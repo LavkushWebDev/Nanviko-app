@@ -1,12 +1,11 @@
 import { boot } from "@/store/progress";
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
-import { useEffect, useState } from "react";
-import { View, Image } from "react-native";
+import { useCallback, useEffect, useState } from "react";
 import { useFonts } from "expo-font";
-import LottieView from "@/components/LaunchAnimation";
+import { SplashScreen } from "@/components/SplashScreen";
 import { loadPrefs, usePrefs } from "@/store/preferences";
-import { T, s, AppButton } from "@/components/ui";
+import { T } from "@/components/ui";
 export default function Layout() {
   const [fonts, error] = useFonts({
     Fredoka: require("@expo-google-fonts/fredoka/600SemiBold/Fredoka_600SemiBold.ttf"),
@@ -14,44 +13,29 @@ export default function Layout() {
     Hindi: require("@expo-google-fonts/noto-sans-devanagari/600SemiBold/NotoSansDevanagari_600SemiBold.ttf"),
   });
   const [ready, start] = useState(false),
+    [animDone, setAnimDone] = useState(false),
     [failed, fail] = useState(false);
   const done = usePrefs((s) => s.done),
     storage = usePrefs((s) => s.error);
+  const onAnimationComplete = useCallback(() => setAnimDone(true), []);
   function init() {
     fail(false);
-    Promise.all([boot(), loadPrefs(), new Promise((r) => setTimeout(r, 1300))])
+    Promise.all([boot(), loadPrefs()])
       .then(() => start(true))
       .catch(() => fail(true));
   }
   useEffect(init, []);
-  if (!ready || (!fonts && !error))
+  if (!ready || !animDone || (!fonts && !error))
     return (
-      <View
-        style={[
-          s.fill,
-          { alignItems: "center", justifyContent: "center", gap: 14 },
-        ]}
-      >
-        <Image
-          resizeMethod="resize"
-          source={require("../assets/icon.png")}
-          style={{ width: 150, height: 150, borderRadius: 48 }}
+      <>
+        <StatusBar style="dark" />
+        <SplashScreen
+          failed={failed}
+          onRetry={init}
+          fontsLoaded={Boolean(fonts)}
+          onAnimationComplete={onAnimationComplete}
         />
-        <T bold size={40}>
-          Nanviko
-        </T>
-        <T>Little Minds, Big Dreams</T>
-        {failed ? (
-          <AppButton label="Retry / फिर कोशिश करें" onPress={init} />
-        ) : (
-          <LottieView
-            autoPlay
-            loop
-            source={require("../assets/bounce.json")}
-            style={{ width: 160, height: 60 }}
-          />
-        )}
-      </View>
+      </>
     );
   return (
     <>
