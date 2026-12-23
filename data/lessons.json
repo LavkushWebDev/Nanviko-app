@@ -1,0 +1,1680 @@
+[
+  {
+    "id": "abc",
+    "en": "ABC",
+    "hi": "अंग्रेज़ी",
+    "items": [
+      {
+        "id": "abc0",
+        "art": "🍎",
+        "en": "A for Apple",
+        "hi": "सेब"
+      },
+      {
+        "id": "abc1",
+        "art": "⚽",
+        "en": "B for Ball",
+        "hi": "गेंद"
+      },
+      {
+        "id": "abc2",
+        "art": "🐈",
+        "en": "C for Cat",
+        "hi": "बिल्ली"
+      },
+      {
+        "id": "abc3",
+        "art": "🐕",
+        "en": "D for Dog",
+        "hi": "कुत्ता"
+      },
+      {
+        "id": "abc4",
+        "art": "🐘",
+        "en": "E for Elephant",
+        "hi": "हाथी"
+      },
+      {
+        "id": "abc5",
+        "art": "🐟",
+        "en": "F for Fish",
+        "hi": "मछली"
+      },
+      {
+        "id": "abc6",
+        "art": "🍇",
+        "en": "G for Grapes",
+        "hi": "अंगूर"
+      },
+      {
+        "id": "abc7",
+        "art": "🏠",
+        "en": "H for House",
+        "hi": "घर"
+      },
+      {
+        "id": "abc8",
+        "art": "🍦",
+        "en": "I for Ice cream",
+        "hi": "आइसक्रीम"
+      },
+      {
+        "id": "abc9",
+        "art": "🧃",
+        "en": "J for Juice",
+        "hi": "रस"
+      },
+      {
+        "id": "abc10",
+        "art": "🪁",
+        "en": "K for Kite",
+        "hi": "पतंग"
+      },
+      {
+        "id": "abc11",
+        "art": "🦁",
+        "en": "L for Lion",
+        "hi": "शेर"
+      },
+      {
+        "id": "abc12",
+        "art": "🥭",
+        "en": "M for Mango",
+        "hi": "आम"
+      },
+      {
+        "id": "abc13",
+        "art": "🪺",
+        "en": "N for Nest",
+        "hi": "घोंसला"
+      },
+      {
+        "id": "abc14",
+        "art": "🍊",
+        "en": "O for Orange",
+        "hi": "संतरा"
+      },
+      {
+        "id": "abc15",
+        "art": "🦜",
+        "en": "P for Parrot",
+        "hi": "तोता"
+      },
+      {
+        "id": "abc16",
+        "art": "👸",
+        "en": "Q for Queen",
+        "hi": "रानी"
+      },
+      {
+        "id": "abc17",
+        "art": "🐇",
+        "en": "R for Rabbit",
+        "hi": "खरगोश"
+      },
+      {
+        "id": "abc18",
+        "art": "☀️",
+        "en": "S for Sun",
+        "hi": "सूरज"
+      },
+      {
+        "id": "abc19",
+        "art": "🐅",
+        "en": "T for Tiger",
+        "hi": "बाघ"
+      },
+      {
+        "id": "abc20",
+        "art": "☂️",
+        "en": "U for Umbrella",
+        "hi": "छाता"
+      },
+      {
+        "id": "abc21",
+        "art": "🎻",
+        "en": "V for Violin",
+        "hi": "वायलिन"
+      },
+      {
+        "id": "abc22",
+        "art": "⌚",
+        "en": "W for Watch",
+        "hi": "घड़ी"
+      },
+      {
+        "id": "abc23",
+        "art": "🩻",
+        "en": "X for X-ray",
+        "hi": "एक्स रे"
+      },
+      {
+        "id": "abc24",
+        "art": "🧶",
+        "en": "Y for Yarn",
+        "hi": "ऊन"
+      },
+      {
+        "id": "abc25",
+        "art": "🦓",
+        "en": "Z for Zebra",
+        "hi": "ज़ेब्रा"
+      }
+    ]
+  },
+  {
+    "id": "hindi",
+    "en": "Hindi letters",
+    "hi": "हिन्दी वर्णमाला",
+    "items": [
+      {
+        "id": "hindi0",
+        "art": "🍎",
+        "en": "Pomegranate",
+        "hi": "अ • अनार"
+      },
+      {
+        "id": "hindi1",
+        "art": "🥭",
+        "en": "Mango",
+        "hi": "आ • आम"
+      },
+      {
+        "id": "hindi2",
+        "art": "🌱",
+        "en": "Tamarind",
+        "hi": "इ • इमली"
+      },
+      {
+        "id": "hindi3",
+        "art": "🧱",
+        "en": "Brick",
+        "hi": "ई • ईंट"
+      },
+      {
+        "id": "hindi4",
+        "art": "🦉",
+        "en": "Owl",
+        "hi": "उ • उल्लू"
+      },
+      {
+        "id": "hindi5",
+        "art": "🧶",
+        "en": "Wool",
+        "hi": "ऊ • ऊन"
+      },
+      {
+        "id": "hindi6",
+        "art": "🧘",
+        "en": "Sage",
+        "hi": "ऋ • ऋषि"
+      },
+      {
+        "id": "hindi7",
+        "art": "1️⃣",
+        "en": "One",
+        "hi": "ए • एक"
+      },
+      {
+        "id": "hindi8",
+        "art": "👓",
+        "en": "Glasses",
+        "hi": "ऐ • ऐनक"
+      },
+      {
+        "id": "hindi9",
+        "art": "💧",
+        "en": "Dew",
+        "hi": "ओ • ओस"
+      },
+      {
+        "id": "hindi10",
+        "art": "👩",
+        "en": "Woman",
+        "hi": "औ • औरत"
+      },
+      {
+        "id": "hindi11",
+        "art": "🍇",
+        "en": "Grapes",
+        "hi": "अं • अंगूर"
+      },
+      {
+        "id": "hindi12",
+        "art": "अः",
+        "en": "Visarga",
+        "hi": "अः"
+      },
+      {
+        "id": "hindi13",
+        "art": "🪷",
+        "en": "Lotus",
+        "hi": "क • कमल"
+      },
+      {
+        "id": "hindi14",
+        "art": "🐇",
+        "en": "Rabbit",
+        "hi": "ख • खरगोश"
+      },
+      {
+        "id": "hindi15",
+        "art": "🐄",
+        "en": "Cow",
+        "hi": "ग • गाय"
+      },
+      {
+        "id": "hindi16",
+        "art": "🏠",
+        "en": "House",
+        "hi": "घ • घर"
+      },
+      {
+        "id": "hindi17",
+        "art": "ङ",
+        "en": "Nasal letter",
+        "hi": "ङ"
+      },
+      {
+        "id": "hindi18",
+        "art": "🌙",
+        "en": "Moon",
+        "hi": "च • चाँद"
+      },
+      {
+        "id": "hindi19",
+        "art": "☂️",
+        "en": "Umbrella",
+        "hi": "छ • छाता"
+      },
+      {
+        "id": "hindi20",
+        "art": "🚢",
+        "en": "Ship",
+        "hi": "ज • जहाज़"
+      },
+      {
+        "id": "hindi21",
+        "art": "🌳",
+        "en": "Tree",
+        "hi": "झ • झाड़"
+      },
+      {
+        "id": "hindi22",
+        "art": "ञ",
+        "en": "Nasal letter",
+        "hi": "ञ"
+      },
+      {
+        "id": "hindi23",
+        "art": "🍅",
+        "en": "Tomato",
+        "hi": "ट • टमाटर"
+      },
+      {
+        "id": "hindi24",
+        "art": "☃️",
+        "en": "Cold",
+        "hi": "ठ • ठंड"
+      },
+      {
+        "id": "hindi25",
+        "art": "🥁",
+        "en": "Drum",
+        "hi": "ड • डमरू"
+      },
+      {
+        "id": "hindi26",
+        "art": "🥁",
+        "en": "Large drum",
+        "hi": "ढ • ढोल"
+      },
+      {
+        "id": "hindi27",
+        "art": "🏹",
+        "en": "Arrow",
+        "hi": "ण • बाण"
+      },
+      {
+        "id": "hindi28",
+        "art": "🦋",
+        "en": "Butterfly",
+        "hi": "त • तितली"
+      },
+      {
+        "id": "hindi29",
+        "art": "🍽️",
+        "en": "Plate",
+        "hi": "थ • थाली"
+      },
+      {
+        "id": "hindi30",
+        "art": "🦷",
+        "en": "Tooth",
+        "hi": "द • दाँत"
+      },
+      {
+        "id": "hindi31",
+        "art": "🏹",
+        "en": "Bow",
+        "hi": "ध • धनुष"
+      },
+      {
+        "id": "hindi32",
+        "art": "🚤",
+        "en": "Boat",
+        "hi": "न • नाव"
+      },
+      {
+        "id": "hindi33",
+        "art": "🪁",
+        "en": "Kite",
+        "hi": "प • पतंग"
+      },
+      {
+        "id": "hindi34",
+        "art": "🍎",
+        "en": "Fruit",
+        "hi": "फ • फल"
+      },
+      {
+        "id": "hindi35",
+        "art": "🐐",
+        "en": "Goat",
+        "hi": "ब • बकरी"
+      },
+      {
+        "id": "hindi36",
+        "art": "🐻",
+        "en": "Bear",
+        "hi": "भ • भालू"
+      },
+      {
+        "id": "hindi37",
+        "art": "🐟",
+        "en": "Fish",
+        "hi": "म • मछली"
+      },
+      {
+        "id": "hindi38",
+        "art": "🧘",
+        "en": "Yoga",
+        "hi": "य • योग"
+      },
+      {
+        "id": "hindi39",
+        "art": "🛞",
+        "en": "Chariot",
+        "hi": "र • रथ"
+      },
+      {
+        "id": "hindi40",
+        "art": "🦊",
+        "en": "Fox",
+        "hi": "ल • लोमड़ी"
+      },
+      {
+        "id": "hindi41",
+        "art": "🌲",
+        "en": "Forest",
+        "hi": "व • वन"
+      },
+      {
+        "id": "hindi42",
+        "art": "🦁",
+        "en": "Lion",
+        "hi": "श • शेर"
+      },
+      {
+        "id": "hindi43",
+        "art": "⬡",
+        "en": "Hexagon",
+        "hi": "ष • षट्कोण"
+      },
+      {
+        "id": "hindi44",
+        "art": "🍎",
+        "en": "Apple",
+        "hi": "स • सेब"
+      },
+      {
+        "id": "hindi45",
+        "art": "🐘",
+        "en": "Elephant",
+        "hi": "ह • हाथी"
+      },
+      {
+        "id": "hindi46",
+        "art": "⚔️",
+        "en": "Warrior",
+        "hi": "क्ष • क्षत्रिय"
+      },
+      {
+        "id": "hindi47",
+        "art": "🔱",
+        "en": "Trident",
+        "hi": "त्र • त्रिशूल"
+      },
+      {
+        "id": "hindi48",
+        "art": "📚",
+        "en": "Knowledge",
+        "hi": "ज्ञ • ज्ञान"
+      },
+      {
+        "id": "hindi49",
+        "art": "🧑‍🏫",
+        "en": "Class",
+        "hi": "श्र • श्रेणी"
+      }
+    ]
+  },
+  {
+    "id": "numbers",
+    "en": "Numbers",
+    "hi": "गिनती",
+    "items": [
+      {
+        "id": "numbers0",
+        "art": "1",
+        "en": "One",
+        "hi": "एक"
+      },
+      {
+        "id": "numbers1",
+        "art": "2",
+        "en": "Two",
+        "hi": "दो"
+      },
+      {
+        "id": "numbers2",
+        "art": "3",
+        "en": "Three",
+        "hi": "तीन"
+      },
+      {
+        "id": "numbers3",
+        "art": "4",
+        "en": "Four",
+        "hi": "चार"
+      },
+      {
+        "id": "numbers4",
+        "art": "5",
+        "en": "Five",
+        "hi": "पाँच"
+      },
+      {
+        "id": "numbers5",
+        "art": "6",
+        "en": "Six",
+        "hi": "छह"
+      },
+      {
+        "id": "numbers6",
+        "art": "7",
+        "en": "Seven",
+        "hi": "सात"
+      },
+      {
+        "id": "numbers7",
+        "art": "8",
+        "en": "Eight",
+        "hi": "आठ"
+      },
+      {
+        "id": "numbers8",
+        "art": "9",
+        "en": "Nine",
+        "hi": "नौ"
+      },
+      {
+        "id": "numbers9",
+        "art": "10",
+        "en": "Ten",
+        "hi": "दस"
+      },
+      {
+        "id": "numbers10",
+        "art": "11",
+        "en": "Eleven",
+        "hi": "ग्यारह"
+      },
+      {
+        "id": "numbers11",
+        "art": "12",
+        "en": "Twelve",
+        "hi": "बारह"
+      },
+      {
+        "id": "numbers12",
+        "art": "13",
+        "en": "Thirteen",
+        "hi": "तेरह"
+      },
+      {
+        "id": "numbers13",
+        "art": "14",
+        "en": "Fourteen",
+        "hi": "चौदह"
+      },
+      {
+        "id": "numbers14",
+        "art": "15",
+        "en": "Fifteen",
+        "hi": "पंद्रह"
+      },
+      {
+        "id": "numbers15",
+        "art": "16",
+        "en": "Sixteen",
+        "hi": "सोलह"
+      },
+      {
+        "id": "numbers16",
+        "art": "17",
+        "en": "Seventeen",
+        "hi": "सत्रह"
+      },
+      {
+        "id": "numbers17",
+        "art": "18",
+        "en": "Eighteen",
+        "hi": "अठारह"
+      },
+      {
+        "id": "numbers18",
+        "art": "19",
+        "en": "Nineteen",
+        "hi": "उन्नीस"
+      },
+      {
+        "id": "numbers19",
+        "art": "20",
+        "en": "Twenty",
+        "hi": "बीस"
+      },
+      {
+        "id": "numbers20",
+        "art": "21",
+        "en": "Twenty One",
+        "hi": "इक्कीस"
+      },
+      {
+        "id": "numbers21",
+        "art": "22",
+        "en": "Twenty Two",
+        "hi": "बाईस"
+      },
+      {
+        "id": "numbers22",
+        "art": "23",
+        "en": "Twenty Three",
+        "hi": "तेईस"
+      },
+      {
+        "id": "numbers23",
+        "art": "24",
+        "en": "Twenty Four",
+        "hi": "चौबीस"
+      },
+      {
+        "id": "numbers24",
+        "art": "25",
+        "en": "Twenty Five",
+        "hi": "पच्चीस"
+      },
+      {
+        "id": "numbers25",
+        "art": "26",
+        "en": "Twenty Six",
+        "hi": "छब्बीस"
+      },
+      {
+        "id": "numbers26",
+        "art": "27",
+        "en": "Twenty Seven",
+        "hi": "सत्ताईस"
+      },
+      {
+        "id": "numbers27",
+        "art": "28",
+        "en": "Twenty Eight",
+        "hi": "अट्ठाईस"
+      },
+      {
+        "id": "numbers28",
+        "art": "29",
+        "en": "Twenty Nine",
+        "hi": "उनतीस"
+      },
+      {
+        "id": "numbers29",
+        "art": "30",
+        "en": "Thirty",
+        "hi": "तीस"
+      },
+      {
+        "id": "numbers30",
+        "art": "31",
+        "en": "Thirty One",
+        "hi": "इकतीस"
+      },
+      {
+        "id": "numbers31",
+        "art": "32",
+        "en": "Thirty Two",
+        "hi": "बत्तीस"
+      },
+      {
+        "id": "numbers32",
+        "art": "33",
+        "en": "Thirty Three",
+        "hi": "तैंतीस"
+      },
+      {
+        "id": "numbers33",
+        "art": "34",
+        "en": "Thirty Four",
+        "hi": "चौंतीस"
+      },
+      {
+        "id": "numbers34",
+        "art": "35",
+        "en": "Thirty Five",
+        "hi": "पैंतीस"
+      },
+      {
+        "id": "numbers35",
+        "art": "36",
+        "en": "Thirty Six",
+        "hi": "छत्तीस"
+      },
+      {
+        "id": "numbers36",
+        "art": "37",
+        "en": "Thirty Seven",
+        "hi": "सैंतीस"
+      },
+      {
+        "id": "numbers37",
+        "art": "38",
+        "en": "Thirty Eight",
+        "hi": "अड़तीस"
+      },
+      {
+        "id": "numbers38",
+        "art": "39",
+        "en": "Thirty Nine",
+        "hi": "उनतालीस"
+      },
+      {
+        "id": "numbers39",
+        "art": "40",
+        "en": "Forty",
+        "hi": "चालीस"
+      },
+      {
+        "id": "numbers40",
+        "art": "41",
+        "en": "Forty One",
+        "hi": "इकतालीस"
+      },
+      {
+        "id": "numbers41",
+        "art": "42",
+        "en": "Forty Two",
+        "hi": "बयालीस"
+      },
+      {
+        "id": "numbers42",
+        "art": "43",
+        "en": "Forty Three",
+        "hi": "तैंतालीस"
+      },
+      {
+        "id": "numbers43",
+        "art": "44",
+        "en": "Forty Four",
+        "hi": "चवालीस"
+      },
+      {
+        "id": "numbers44",
+        "art": "45",
+        "en": "Forty Five",
+        "hi": "पैंतालीस"
+      },
+      {
+        "id": "numbers45",
+        "art": "46",
+        "en": "Forty Six",
+        "hi": "छियालीस"
+      },
+      {
+        "id": "numbers46",
+        "art": "47",
+        "en": "Forty Seven",
+        "hi": "सैंतालीस"
+      },
+      {
+        "id": "numbers47",
+        "art": "48",
+        "en": "Forty Eight",
+        "hi": "अड़तालीस"
+      },
+      {
+        "id": "numbers48",
+        "art": "49",
+        "en": "Forty Nine",
+        "hi": "उनचास"
+      },
+      {
+        "id": "numbers49",
+        "art": "50",
+        "en": "Fifty",
+        "hi": "पचास"
+      },
+      {
+        "id": "numbers50",
+        "art": "51",
+        "en": "Fifty One",
+        "hi": "इक्यावन"
+      },
+      {
+        "id": "numbers51",
+        "art": "52",
+        "en": "Fifty Two",
+        "hi": "बावन"
+      },
+      {
+        "id": "numbers52",
+        "art": "53",
+        "en": "Fifty Three",
+        "hi": "तिरपन"
+      },
+      {
+        "id": "numbers53",
+        "art": "54",
+        "en": "Fifty Four",
+        "hi": "चौवन"
+      },
+      {
+        "id": "numbers54",
+        "art": "55",
+        "en": "Fifty Five",
+        "hi": "पचपन"
+      },
+      {
+        "id": "numbers55",
+        "art": "56",
+        "en": "Fifty Six",
+        "hi": "छप्पन"
+      },
+      {
+        "id": "numbers56",
+        "art": "57",
+        "en": "Fifty Seven",
+        "hi": "सत्तावन"
+      },
+      {
+        "id": "numbers57",
+        "art": "58",
+        "en": "Fifty Eight",
+        "hi": "अट्ठावन"
+      },
+      {
+        "id": "numbers58",
+        "art": "59",
+        "en": "Fifty Nine",
+        "hi": "उनसठ"
+      },
+      {
+        "id": "numbers59",
+        "art": "60",
+        "en": "Sixty",
+        "hi": "साठ"
+      },
+      {
+        "id": "numbers60",
+        "art": "61",
+        "en": "Sixty One",
+        "hi": "इकसठ"
+      },
+      {
+        "id": "numbers61",
+        "art": "62",
+        "en": "Sixty Two",
+        "hi": "बासठ"
+      },
+      {
+        "id": "numbers62",
+        "art": "63",
+        "en": "Sixty Three",
+        "hi": "तिरसठ"
+      },
+      {
+        "id": "numbers63",
+        "art": "64",
+        "en": "Sixty Four",
+        "hi": "चौंसठ"
+      },
+      {
+        "id": "numbers64",
+        "art": "65",
+        "en": "Sixty Five",
+        "hi": "पैंसठ"
+      },
+      {
+        "id": "numbers65",
+        "art": "66",
+        "en": "Sixty Six",
+        "hi": "छियासठ"
+      },
+      {
+        "id": "numbers66",
+        "art": "67",
+        "en": "Sixty Seven",
+        "hi": "सड़सठ"
+      },
+      {
+        "id": "numbers67",
+        "art": "68",
+        "en": "Sixty Eight",
+        "hi": "अड़सठ"
+      },
+      {
+        "id": "numbers68",
+        "art": "69",
+        "en": "Sixty Nine",
+        "hi": "उनहत्तर"
+      },
+      {
+        "id": "numbers69",
+        "art": "70",
+        "en": "Seventy",
+        "hi": "सत्तर"
+      },
+      {
+        "id": "numbers70",
+        "art": "71",
+        "en": "Seventy One",
+        "hi": "इकहत्तर"
+      },
+      {
+        "id": "numbers71",
+        "art": "72",
+        "en": "Seventy Two",
+        "hi": "बहत्तर"
+      },
+      {
+        "id": "numbers72",
+        "art": "73",
+        "en": "Seventy Three",
+        "hi": "तिहत्तर"
+      },
+      {
+        "id": "numbers73",
+        "art": "74",
+        "en": "Seventy Four",
+        "hi": "चौहत्तर"
+      },
+      {
+        "id": "numbers74",
+        "art": "75",
+        "en": "Seventy Five",
+        "hi": "पचहत्तर"
+      },
+      {
+        "id": "numbers75",
+        "art": "76",
+        "en": "Seventy Six",
+        "hi": "छिहत्तर"
+      },
+      {
+        "id": "numbers76",
+        "art": "77",
+        "en": "Seventy Seven",
+        "hi": "सतहत्तर"
+      },
+      {
+        "id": "numbers77",
+        "art": "78",
+        "en": "Seventy Eight",
+        "hi": "अठहत्तर"
+      },
+      {
+        "id": "numbers78",
+        "art": "79",
+        "en": "Seventy Nine",
+        "hi": "उनासी"
+      },
+      {
+        "id": "numbers79",
+        "art": "80",
+        "en": "Eighty",
+        "hi": "अस्सी"
+      },
+      {
+        "id": "numbers80",
+        "art": "81",
+        "en": "Eighty One",
+        "hi": "इक्यासी"
+      },
+      {
+        "id": "numbers81",
+        "art": "82",
+        "en": "Eighty Two",
+        "hi": "बयासी"
+      },
+      {
+        "id": "numbers82",
+        "art": "83",
+        "en": "Eighty Three",
+        "hi": "तिरासी"
+      },
+      {
+        "id": "numbers83",
+        "art": "84",
+        "en": "Eighty Four",
+        "hi": "चौरासी"
+      },
+      {
+        "id": "numbers84",
+        "art": "85",
+        "en": "Eighty Five",
+        "hi": "पचासी"
+      },
+      {
+        "id": "numbers85",
+        "art": "86",
+        "en": "Eighty Six",
+        "hi": "छियासी"
+      },
+      {
+        "id": "numbers86",
+        "art": "87",
+        "en": "Eighty Seven",
+        "hi": "सत्तासी"
+      },
+      {
+        "id": "numbers87",
+        "art": "88",
+        "en": "Eighty Eight",
+        "hi": "अट्ठासी"
+      },
+      {
+        "id": "numbers88",
+        "art": "89",
+        "en": "Eighty Nine",
+        "hi": "नवासी"
+      },
+      {
+        "id": "numbers89",
+        "art": "90",
+        "en": "Ninety",
+        "hi": "नब्बे"
+      },
+      {
+        "id": "numbers90",
+        "art": "91",
+        "en": "Ninety One",
+        "hi": "इक्यानवे"
+      },
+      {
+        "id": "numbers91",
+        "art": "92",
+        "en": "Ninety Two",
+        "hi": "बानवे"
+      },
+      {
+        "id": "numbers92",
+        "art": "93",
+        "en": "Ninety Three",
+        "hi": "तिरानवे"
+      },
+      {
+        "id": "numbers93",
+        "art": "94",
+        "en": "Ninety Four",
+        "hi": "चौरानवे"
+      },
+      {
+        "id": "numbers94",
+        "art": "95",
+        "en": "Ninety Five",
+        "hi": "पंचानवे"
+      },
+      {
+        "id": "numbers95",
+        "art": "96",
+        "en": "Ninety Six",
+        "hi": "छियानवे"
+      },
+      {
+        "id": "numbers96",
+        "art": "97",
+        "en": "Ninety Seven",
+        "hi": "सत्तानवे"
+      },
+      {
+        "id": "numbers97",
+        "art": "98",
+        "en": "Ninety Eight",
+        "hi": "अट्ठानवे"
+      },
+      {
+        "id": "numbers98",
+        "art": "99",
+        "en": "Ninety Nine",
+        "hi": "निन्यानवे"
+      },
+      {
+        "id": "numbers99",
+        "art": "100",
+        "en": "One hundred",
+        "hi": "सौ"
+      }
+    ]
+  },
+  {
+    "id": "animals",
+    "en": "Animals",
+    "hi": "जानवर",
+    "items": [
+      {
+        "id": "animals0",
+        "art": "🐶",
+        "en": "Dog",
+        "hi": "कुत्ता"
+      },
+      {
+        "id": "animals1",
+        "art": "🐱",
+        "en": "Cat",
+        "hi": "बिल्ली"
+      },
+      {
+        "id": "animals2",
+        "art": "🐯",
+        "en": "Tiger",
+        "hi": "बाघ"
+      },
+      {
+        "id": "animals3",
+        "art": "🐵",
+        "en": "Monkey",
+        "hi": "बंदर"
+      },
+      {
+        "id": "animals4",
+        "art": "🐘",
+        "en": "Elephant",
+        "hi": "हाथी"
+      },
+      {
+        "id": "animals5",
+        "art": "🐄",
+        "en": "Cow",
+        "hi": "गाय"
+      },
+      {
+        "id": "animals6",
+        "art": "🐰",
+        "en": "Rabbit",
+        "hi": "खरगोश"
+      },
+      {
+        "id": "animals7",
+        "art": "🦁",
+        "en": "Lion",
+        "hi": "शेर"
+      }
+    ]
+  },
+  {
+    "id": "birds",
+    "en": "Birds",
+    "hi": "पक्षी",
+    "items": [
+      {
+        "id": "birds0",
+        "art": "🦜",
+        "en": "Parrot",
+        "hi": "तोता"
+      },
+      {
+        "id": "birds1",
+        "art": "🦚",
+        "en": "Peacock",
+        "hi": "मोर"
+      },
+      {
+        "id": "birds2",
+        "art": "🦢",
+        "en": "Swan",
+        "hi": "हंस"
+      },
+      {
+        "id": "birds3",
+        "art": "🦉",
+        "en": "Owl",
+        "hi": "उल्लू"
+      },
+      {
+        "id": "birds4",
+        "art": "🐓",
+        "en": "Rooster",
+        "hi": "मुर्गा"
+      },
+      {
+        "id": "birds5",
+        "art": "🦆",
+        "en": "Duck",
+        "hi": "बत्तख"
+      }
+    ]
+  },
+  {
+    "id": "fruits",
+    "en": "Fruits",
+    "hi": "फल",
+    "items": [
+      {
+        "id": "fruits0",
+        "art": "🍎",
+        "en": "Apple",
+        "hi": "सेब"
+      },
+      {
+        "id": "fruits1",
+        "art": "🥭",
+        "en": "Mango",
+        "hi": "आम"
+      },
+      {
+        "id": "fruits2",
+        "art": "🍇",
+        "en": "Grapes",
+        "hi": "अंगूर"
+      },
+      {
+        "id": "fruits3",
+        "art": "🍌",
+        "en": "Banana",
+        "hi": "केला"
+      },
+      {
+        "id": "fruits4",
+        "art": "🍉",
+        "en": "Watermelon",
+        "hi": "तरबूज"
+      },
+      {
+        "id": "fruits5",
+        "art": "🍍",
+        "en": "Pineapple",
+        "hi": "अनानास"
+      }
+    ]
+  },
+  {
+    "id": "veg",
+    "en": "Vegetables",
+    "hi": "सब्जियाँ",
+    "items": [
+      {
+        "id": "veg0",
+        "art": "🥕",
+        "en": "Carrot",
+        "hi": "गाजर"
+      },
+      {
+        "id": "veg1",
+        "art": "🥔",
+        "en": "Potato",
+        "hi": "आलू"
+      },
+      {
+        "id": "veg2",
+        "art": "🍆",
+        "en": "Eggplant",
+        "hi": "बैंगन"
+      },
+      {
+        "id": "veg3",
+        "art": "🧅",
+        "en": "Onion",
+        "hi": "प्याज़"
+      },
+      {
+        "id": "veg4",
+        "art": "🥒",
+        "en": "Cucumber",
+        "hi": "खीरा"
+      },
+      {
+        "id": "veg5",
+        "art": "🧄",
+        "en": "Garlic",
+        "hi": "लहसुन"
+      }
+    ]
+  },
+  {
+    "id": "colors",
+    "en": "Colors",
+    "hi": "रंग",
+    "items": [
+      {
+        "id": "colors0",
+        "art": "🔴",
+        "en": "Red",
+        "hi": "लाल"
+      },
+      {
+        "id": "colors1",
+        "art": "🔵",
+        "en": "Blue",
+        "hi": "नीला"
+      },
+      {
+        "id": "colors2",
+        "art": "🟢",
+        "en": "Green",
+        "hi": "हरा"
+      },
+      {
+        "id": "colors3",
+        "art": "🟡",
+        "en": "Yellow",
+        "hi": "पीला"
+      },
+      {
+        "id": "colors4",
+        "art": "🟠",
+        "en": "Orange",
+        "hi": "नारंगी"
+      },
+      {
+        "id": "colors5",
+        "art": "🟣",
+        "en": "Purple",
+        "hi": "बैंगनी"
+      }
+    ]
+  },
+  {
+    "id": "shapes",
+    "en": "Shapes",
+    "hi": "आकार",
+    "items": [
+      {
+        "id": "shapes0",
+        "art": "🔵",
+        "en": "Circle",
+        "hi": "वृत्त"
+      },
+      {
+        "id": "shapes1",
+        "art": "🟦",
+        "en": "Square",
+        "hi": "वर्ग"
+      },
+      {
+        "id": "shapes2",
+        "art": "🔺",
+        "en": "Triangle",
+        "hi": "त्रिभुज"
+      },
+      {
+        "id": "shapes3",
+        "art": "🔷",
+        "en": "Diamond",
+        "hi": "हीराकार"
+      },
+      {
+        "id": "shapes4",
+        "art": "⭐",
+        "en": "Star",
+        "hi": "तारा"
+      },
+      {
+        "id": "shapes5",
+        "art": "❤️",
+        "en": "Heart",
+        "hi": "दिल"
+      }
+    ]
+  },
+  {
+    "id": "travel",
+    "en": "Vehicles",
+    "hi": "वाहन",
+    "items": [
+      {
+        "id": "travel0",
+        "art": "🚗",
+        "en": "Car",
+        "hi": "कार"
+      },
+      {
+        "id": "travel1",
+        "art": "🚲",
+        "en": "Bicycle",
+        "hi": "साइकिल"
+      },
+      {
+        "id": "travel2",
+        "art": "🚂",
+        "en": "Train",
+        "hi": "रेलगाड़ी"
+      },
+      {
+        "id": "travel3",
+        "art": "✈️",
+        "en": "Plane",
+        "hi": "हवाई जहाज़"
+      },
+      {
+        "id": "travel4",
+        "art": "🚌",
+        "en": "Bus",
+        "hi": "बस"
+      },
+      {
+        "id": "travel5",
+        "art": "🚢",
+        "en": "Ship",
+        "hi": "जहाज़"
+      }
+    ]
+  },
+  {
+    "id": "body",
+    "en": "Body parts",
+    "hi": "शरीर",
+    "items": [
+      {
+        "id": "body0",
+        "art": "👀",
+        "en": "Eyes",
+        "hi": "आँखें"
+      },
+      {
+        "id": "body1",
+        "art": "👃",
+        "en": "Nose",
+        "hi": "नाक"
+      },
+      {
+        "id": "body2",
+        "art": "👂",
+        "en": "Ear",
+        "hi": "कान"
+      },
+      {
+        "id": "body3",
+        "art": "🦶",
+        "en": "Foot",
+        "hi": "पैर"
+      },
+      {
+        "id": "body4",
+        "art": "✋",
+        "en": "Hand",
+        "hi": "हाथ"
+      },
+      {
+        "id": "body5",
+        "art": "🦷",
+        "en": "Tooth",
+        "hi": "दाँत"
+      }
+    ]
+  },
+  {
+    "id": "days",
+    "en": "Weekdays",
+    "hi": "सप्ताह",
+    "items": [
+      {
+        "id": "days0",
+        "art": "📅 1",
+        "en": "Monday",
+        "hi": "सोमवार"
+      },
+      {
+        "id": "days1",
+        "art": "📅 2",
+        "en": "Tuesday",
+        "hi": "मंगलवार"
+      },
+      {
+        "id": "days2",
+        "art": "📅 3",
+        "en": "Wednesday",
+        "hi": "बुधवार"
+      },
+      {
+        "id": "days3",
+        "art": "📅 4",
+        "en": "Thursday",
+        "hi": "गुरुवार"
+      },
+      {
+        "id": "days4",
+        "art": "📅 5",
+        "en": "Friday",
+        "hi": "शुक्रवार"
+      },
+      {
+        "id": "days5",
+        "art": "📅 6",
+        "en": "Saturday",
+        "hi": "शनिवार"
+      },
+      {
+        "id": "days6",
+        "art": "📅 7",
+        "en": "Sunday",
+        "hi": "रविवार"
+      }
+    ]
+  },
+  {
+    "id": "months",
+    "en": "Months",
+    "hi": "महीने",
+    "items": [
+      {
+        "id": "months0",
+        "art": "🗓️ 1",
+        "en": "January",
+        "hi": "जनवरी"
+      },
+      {
+        "id": "months1",
+        "art": "🗓️ 2",
+        "en": "February",
+        "hi": "फ़रवरी"
+      },
+      {
+        "id": "months2",
+        "art": "🗓️ 3",
+        "en": "March",
+        "hi": "मार्च"
+      },
+      {
+        "id": "months3",
+        "art": "🗓️ 4",
+        "en": "April",
+        "hi": "अप्रैल"
+      },
+      {
+        "id": "months4",
+        "art": "🗓️ 5",
+        "en": "May",
+        "hi": "मई"
+      },
+      {
+        "id": "months5",
+        "art": "🗓️ 6",
+        "en": "June",
+        "hi": "जून"
+      },
+      {
+        "id": "months6",
+        "art": "🗓️ 7",
+        "en": "July",
+        "hi": "जुलाई"
+      },
+      {
+        "id": "months7",
+        "art": "🗓️ 8",
+        "en": "August",
+        "hi": "अगस्त"
+      },
+      {
+        "id": "months8",
+        "art": "🗓️ 9",
+        "en": "September",
+        "hi": "सितंबर"
+      },
+      {
+        "id": "months9",
+        "art": "🗓️ 10",
+        "en": "October",
+        "hi": "अक्तूबर"
+      },
+      {
+        "id": "months10",
+        "art": "🗓️ 11",
+        "en": "November",
+        "hi": "नवंबर"
+      },
+      {
+        "id": "months11",
+        "art": "🗓️ 12",
+        "en": "December",
+        "hi": "दिसंबर"
+      }
+    ]
+  },
+  {
+    "id": "seasons",
+    "en": "Seasons",
+    "hi": "ऋतुएँ",
+    "items": [
+      {
+        "id": "seasons0",
+        "art": "🌸",
+        "en": "Spring",
+        "hi": "वसंत"
+      },
+      {
+        "id": "seasons1",
+        "art": "🌞",
+        "en": "Summer",
+        "hi": "ग्रीष्म"
+      },
+      {
+        "id": "seasons2",
+        "art": "🌧️",
+        "en": "Monsoon",
+        "hi": "वर्षा"
+      },
+      {
+        "id": "seasons3",
+        "art": "🍂",
+        "en": "Autumn",
+        "hi": "शरद"
+      },
+      {
+        "id": "seasons4",
+        "art": "🌫️",
+        "en": "Pre-winter",
+        "hi": "हेमंत"
+      },
+      {
+        "id": "seasons5",
+        "art": "❄️",
+        "en": "Winter",
+        "hi": "शिशिर"
+      }
+    ]
+  },
+  {
+    "id": "math",
+    "en": "Maths",
+    "hi": "गणित",
+    "items": [
+      {
+        "id": "math0",
+        "art": "1+1",
+        "en": "One plus one is two",
+        "hi": "एक और एक दो"
+      },
+      {
+        "id": "math1",
+        "art": "2+1",
+        "en": "Two plus one is three",
+        "hi": "दो और एक तीन"
+      },
+      {
+        "id": "math2",
+        "art": "3−1",
+        "en": "Three minus one is two",
+        "hi": "तीन में से एक गए तो दो बचे"
+      },
+      {
+        "id": "math3",
+        "art": "4−2",
+        "en": "Four minus two is two",
+        "hi": "चार में से दो गए तो दो बचे"
+      },
+      {
+        "id": "math4",
+        "art": "2+3",
+        "en": "Two plus three is five",
+        "hi": "दो और तीन पाँच"
+      }
+    ]
+  },
+  {
+    "id": "gk",
+    "en": "Our world",
+    "hi": "हमारी दुनिया",
+    "items": [
+      {
+        "id": "gk0",
+        "art": "🌍",
+        "en": "We live on Earth",
+        "hi": "हम पृथ्वी पर रहते हैं"
+      },
+      {
+        "id": "gk1",
+        "art": "☀️",
+        "en": "The Sun is a star",
+        "hi": "सूर्य एक तारा है"
+      },
+      {
+        "id": "gk2",
+        "art": "🐝",
+        "en": "Bees make honey",
+        "hi": "मधुमक्खियाँ शहद बनाती हैं"
+      },
+      {
+        "id": "gk3",
+        "art": "🌱",
+        "en": "Plants need water",
+        "hi": "पौधों को पानी चाहिए"
+      },
+      {
+        "id": "gk4",
+        "art": "🌙",
+        "en": "The Moon orbits Earth",
+        "hi": "चाँद पृथ्वी का चक्कर लगाता है"
+      }
+    ]
+  }
+]

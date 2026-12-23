@@ -1,0 +1,65 @@
+[
+  {
+    "en": "Niko’s little seed",
+    "hi": "निको का नन्हा बीज",
+    "pages": [
+      {
+        "art": "🌱",
+        "en": "Niko planted a seed. By bedtime, nothing had happened.",
+        "hi": "निको ने बीज बोया। रात तक कुछ नहीं हुआ।"
+      },
+      {
+        "art": "💧",
+        "en": "Each morning he gave it water. His friend asked, “Why water dirt?”",
+        "hi": "वह रोज़ थोड़ा पानी डालता। दोस्त बोला, “मिट्टी को पानी क्यों देते हो?”"
+      },
+      {
+        "art": "🌻",
+        "en": "One day a leaf waved hello. “Look,” said Niko, “it was growing where we couldn’t see!”",
+        "hi": "एक दिन पत्ती ने सिर उठाया। निको बोला, “देखो, यह मिट्टी के अंदर बढ़ रहा था!”"
+      }
+    ]
+  },
+  {
+    "en": "Two little boats",
+    "hi": "दो छोटी नावें",
+    "pages": [
+      {
+        "art": "⛵",
+        "en": "Tara made a paper boat. Aman’s paper tore.",
+        "hi": "तारा ने कागज़ की नाव बनाई। अमन का कागज़ फट गया।"
+      },
+      {
+        "art": "✂️",
+        "en": "Tara unfolded her boat. She cut the paper in half.",
+        "hi": "तारा ने नाव खोली और कागज़ के दो टुकड़े किए।"
+      },
+      {
+        "art": "🛶",
+        "en": "They folded two tiny boats and sailed them in a bowl. Now they had a race!",
+        "hi": "दोनों ने छोटी नावें बनाईं। कटोरे में नावें तैरने लगीं। अब दौड़ हो सकती थी!"
+      }
+    ]
+  },
+  {
+    "en": "A song for the rain",
+    "hi": "बारिश का गाना",
+    "pages": [
+      {
+        "art": "🌧️",
+        "en": "Rain tapped on the roof. Mimi missed the playground.",
+        "hi": "छत पर बारिश टपकी। मिमी को मैदान की याद आई।"
+      },
+      {
+        "art": "🥁",
+        "en": "She tapped a bowl. Tip, tap! Papa clapped along.",
+        "hi": "उसने कटोरी बजाई। टिप, टप! पापा ने ताली बजाई।"
+      },
+      {
+        "art": "🎵",
+        "en": "When the rain stopped, Mimi opened the window. “Thank you for the song!”",
+        "hi": "बारिश रुकी। मिमी ने खिड़की खोली और कहा, “गाने के लिए शुक्रिया!”"
+      }
+    ]
+  }
+]

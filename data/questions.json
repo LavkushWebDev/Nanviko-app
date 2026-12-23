@@ -1,0 +1,2873 @@
+[
+  {
+    "topic": "abc",
+    "answer": "abc0",
+    "en": "Find A for Apple",
+    "hi": "चुनें — सेब",
+    "options": [
+      "abc0",
+      "abc1",
+      "abc2"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc1",
+    "en": "Find B for Ball",
+    "hi": "चुनें — गेंद",
+    "options": [
+      "abc1",
+      "abc2",
+      "abc3"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc2",
+    "en": "Find C for Cat",
+    "hi": "चुनें — बिल्ली",
+    "options": [
+      "abc2",
+      "abc3",
+      "abc4"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc3",
+    "en": "Find D for Dog",
+    "hi": "चुनें — कुत्ता",
+    "options": [
+      "abc3",
+      "abc4",
+      "abc5"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc4",
+    "en": "Find E for Elephant",
+    "hi": "चुनें — हाथी",
+    "options": [
+      "abc4",
+      "abc5",
+      "abc6"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc5",
+    "en": "Find F for Fish",
+    "hi": "चुनें — मछली",
+    "options": [
+      "abc5",
+      "abc6",
+      "abc7"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc6",
+    "en": "Find G for Grapes",
+    "hi": "चुनें — अंगूर",
+    "options": [
+      "abc6",
+      "abc7",
+      "abc8"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc7",
+    "en": "Find H for House",
+    "hi": "चुनें — घर",
+    "options": [
+      "abc7",
+      "abc8",
+      "abc9"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc8",
+    "en": "Find I for Ice cream",
+    "hi": "चुनें — आइसक्रीम",
+    "options": [
+      "abc8",
+      "abc9",
+      "abc10"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc9",
+    "en": "Find J for Juice",
+    "hi": "चुनें — रस",
+    "options": [
+      "abc9",
+      "abc10",
+      "abc11"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc10",
+    "en": "Find K for Kite",
+    "hi": "चुनें — पतंग",
+    "options": [
+      "abc10",
+      "abc11",
+      "abc12"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc11",
+    "en": "Find L for Lion",
+    "hi": "चुनें — शेर",
+    "options": [
+      "abc11",
+      "abc12",
+      "abc13"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc12",
+    "en": "Find M for Mango",
+    "hi": "चुनें — आम",
+    "options": [
+      "abc12",
+      "abc13",
+      "abc14"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc13",
+    "en": "Find N for Nest",
+    "hi": "चुनें — घोंसला",
+    "options": [
+      "abc13",
+      "abc14",
+      "abc15"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc14",
+    "en": "Find O for Orange",
+    "hi": "चुनें — संतरा",
+    "options": [
+      "abc14",
+      "abc15",
+      "abc16"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc15",
+    "en": "Find P for Parrot",
+    "hi": "चुनें — तोता",
+    "options": [
+      "abc15",
+      "abc16",
+      "abc17"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc16",
+    "en": "Find Q for Queen",
+    "hi": "चुनें — रानी",
+    "options": [
+      "abc16",
+      "abc17",
+      "abc18"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc17",
+    "en": "Find R for Rabbit",
+    "hi": "चुनें — खरगोश",
+    "options": [
+      "abc17",
+      "abc18",
+      "abc19"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc18",
+    "en": "Find S for Sun",
+    "hi": "चुनें — सूरज",
+    "options": [
+      "abc18",
+      "abc19",
+      "abc20"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc19",
+    "en": "Find T for Tiger",
+    "hi": "चुनें — बाघ",
+    "options": [
+      "abc19",
+      "abc20",
+      "abc21"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc20",
+    "en": "Find U for Umbrella",
+    "hi": "चुनें — छाता",
+    "options": [
+      "abc20",
+      "abc21",
+      "abc22"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc21",
+    "en": "Find V for Violin",
+    "hi": "चुनें — वायलिन",
+    "options": [
+      "abc21",
+      "abc22",
+      "abc23"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc22",
+    "en": "Find W for Watch",
+    "hi": "चुनें — घड़ी",
+    "options": [
+      "abc22",
+      "abc23",
+      "abc24"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc23",
+    "en": "Find X for X-ray",
+    "hi": "चुनें — एक्स रे",
+    "options": [
+      "abc23",
+      "abc24",
+      "abc25"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc24",
+    "en": "Find Y for Yarn",
+    "hi": "चुनें — ऊन",
+    "options": [
+      "abc24",
+      "abc25",
+      "abc0"
+    ]
+  },
+  {
+    "topic": "abc",
+    "answer": "abc25",
+    "en": "Find Z for Zebra",
+    "hi": "चुनें — ज़ेब्रा",
+    "options": [
+      "abc25",
+      "abc0",
+      "abc1"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi0",
+    "en": "Find Pomegranate",
+    "hi": "चुनें — अ • अनार",
+    "options": [
+      "hindi0",
+      "hindi1",
+      "hindi2"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi1",
+    "en": "Find Mango",
+    "hi": "चुनें — आ • आम",
+    "options": [
+      "hindi1",
+      "hindi2",
+      "hindi3"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi2",
+    "en": "Find Tamarind",
+    "hi": "चुनें — इ • इमली",
+    "options": [
+      "hindi2",
+      "hindi3",
+      "hindi4"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi3",
+    "en": "Find Brick",
+    "hi": "चुनें — ई • ईंट",
+    "options": [
+      "hindi3",
+      "hindi4",
+      "hindi5"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi4",
+    "en": "Find Owl",
+    "hi": "चुनें — उ • उल्लू",
+    "options": [
+      "hindi4",
+      "hindi5",
+      "hindi6"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi5",
+    "en": "Find Wool",
+    "hi": "चुनें — ऊ • ऊन",
+    "options": [
+      "hindi5",
+      "hindi6",
+      "hindi7"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi6",
+    "en": "Find Sage",
+    "hi": "चुनें — ऋ • ऋषि",
+    "options": [
+      "hindi6",
+      "hindi7",
+      "hindi8"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi7",
+    "en": "Find One",
+    "hi": "चुनें — ए • एक",
+    "options": [
+      "hindi7",
+      "hindi8",
+      "hindi9"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi8",
+    "en": "Find Glasses",
+    "hi": "चुनें — ऐ • ऐनक",
+    "options": [
+      "hindi8",
+      "hindi9",
+      "hindi10"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi9",
+    "en": "Find Dew",
+    "hi": "चुनें — ओ • ओस",
+    "options": [
+      "hindi9",
+      "hindi10",
+      "hindi11"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi10",
+    "en": "Find Woman",
+    "hi": "चुनें — औ • औरत",
+    "options": [
+      "hindi10",
+      "hindi11",
+      "hindi12"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi11",
+    "en": "Find Grapes",
+    "hi": "चुनें — अं • अंगूर",
+    "options": [
+      "hindi11",
+      "hindi12",
+      "hindi13"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi12",
+    "en": "Find Visarga",
+    "hi": "चुनें — अः",
+    "options": [
+      "hindi12",
+      "hindi13",
+      "hindi14"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi13",
+    "en": "Find Lotus",
+    "hi": "चुनें — क • कमल",
+    "options": [
+      "hindi13",
+      "hindi14",
+      "hindi15"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi14",
+    "en": "Find Rabbit",
+    "hi": "चुनें — ख • खरगोश",
+    "options": [
+      "hindi14",
+      "hindi15",
+      "hindi16"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi15",
+    "en": "Find Cow",
+    "hi": "चुनें — ग • गाय",
+    "options": [
+      "hindi15",
+      "hindi16",
+      "hindi17"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi16",
+    "en": "Find House",
+    "hi": "चुनें — घ • घर",
+    "options": [
+      "hindi16",
+      "hindi17",
+      "hindi18"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi17",
+    "en": "Find Nasal letter",
+    "hi": "चुनें — ङ",
+    "options": [
+      "hindi17",
+      "hindi18",
+      "hindi19"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi18",
+    "en": "Find Moon",
+    "hi": "चुनें — च • चाँद",
+    "options": [
+      "hindi18",
+      "hindi19",
+      "hindi20"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi19",
+    "en": "Find Umbrella",
+    "hi": "चुनें — छ • छाता",
+    "options": [
+      "hindi19",
+      "hindi20",
+      "hindi21"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi20",
+    "en": "Find Ship",
+    "hi": "चुनें — ज • जहाज़",
+    "options": [
+      "hindi20",
+      "hindi21",
+      "hindi22"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi21",
+    "en": "Find Tree",
+    "hi": "चुनें — झ • झाड़",
+    "options": [
+      "hindi21",
+      "hindi22",
+      "hindi23"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi22",
+    "en": "Find Nasal letter",
+    "hi": "चुनें — ञ",
+    "options": [
+      "hindi22",
+      "hindi23",
+      "hindi24"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi23",
+    "en": "Find Tomato",
+    "hi": "चुनें — ट • टमाटर",
+    "options": [
+      "hindi23",
+      "hindi24",
+      "hindi25"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi24",
+    "en": "Find Cold",
+    "hi": "चुनें — ठ • ठंड",
+    "options": [
+      "hindi24",
+      "hindi25",
+      "hindi26"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi25",
+    "en": "Find Drum",
+    "hi": "चुनें — ड • डमरू",
+    "options": [
+      "hindi25",
+      "hindi26",
+      "hindi27"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi26",
+    "en": "Find Large drum",
+    "hi": "चुनें — ढ • ढोल",
+    "options": [
+      "hindi26",
+      "hindi27",
+      "hindi28"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi27",
+    "en": "Find Arrow",
+    "hi": "चुनें — ण • बाण",
+    "options": [
+      "hindi27",
+      "hindi28",
+      "hindi29"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi28",
+    "en": "Find Butterfly",
+    "hi": "चुनें — त • तितली",
+    "options": [
+      "hindi28",
+      "hindi29",
+      "hindi30"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi29",
+    "en": "Find Plate",
+    "hi": "चुनें — थ • थाली",
+    "options": [
+      "hindi29",
+      "hindi30",
+      "hindi31"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi30",
+    "en": "Find Tooth",
+    "hi": "चुनें — द • दाँत",
+    "options": [
+      "hindi30",
+      "hindi31",
+      "hindi32"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi31",
+    "en": "Find Bow",
+    "hi": "चुनें — ध • धनुष",
+    "options": [
+      "hindi31",
+      "hindi32",
+      "hindi33"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi32",
+    "en": "Find Boat",
+    "hi": "चुनें — न • नाव",
+    "options": [
+      "hindi32",
+      "hindi33",
+      "hindi34"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi33",
+    "en": "Find Kite",
+    "hi": "चुनें — प • पतंग",
+    "options": [
+      "hindi33",
+      "hindi34",
+      "hindi35"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi34",
+    "en": "Find Fruit",
+    "hi": "चुनें — फ • फल",
+    "options": [
+      "hindi34",
+      "hindi35",
+      "hindi36"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi35",
+    "en": "Find Goat",
+    "hi": "चुनें — ब • बकरी",
+    "options": [
+      "hindi35",
+      "hindi36",
+      "hindi37"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi36",
+    "en": "Find Bear",
+    "hi": "चुनें — भ • भालू",
+    "options": [
+      "hindi36",
+      "hindi37",
+      "hindi38"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi37",
+    "en": "Find Fish",
+    "hi": "चुनें — म • मछली",
+    "options": [
+      "hindi37",
+      "hindi38",
+      "hindi39"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi38",
+    "en": "Find Yoga",
+    "hi": "चुनें — य • योग",
+    "options": [
+      "hindi38",
+      "hindi39",
+      "hindi40"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi39",
+    "en": "Find Chariot",
+    "hi": "चुनें — र • रथ",
+    "options": [
+      "hindi39",
+      "hindi40",
+      "hindi41"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi40",
+    "en": "Find Fox",
+    "hi": "चुनें — ल • लोमड़ी",
+    "options": [
+      "hindi40",
+      "hindi41",
+      "hindi42"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi41",
+    "en": "Find Forest",
+    "hi": "चुनें — व • वन",
+    "options": [
+      "hindi41",
+      "hindi42",
+      "hindi43"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi42",
+    "en": "Find Lion",
+    "hi": "चुनें — श • शेर",
+    "options": [
+      "hindi42",
+      "hindi43",
+      "hindi44"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi43",
+    "en": "Find Hexagon",
+    "hi": "चुनें — ष • षट्कोण",
+    "options": [
+      "hindi43",
+      "hindi44",
+      "hindi45"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi44",
+    "en": "Find Apple",
+    "hi": "चुनें — स • सेब",
+    "options": [
+      "hindi44",
+      "hindi45",
+      "hindi46"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi45",
+    "en": "Find Elephant",
+    "hi": "चुनें — ह • हाथी",
+    "options": [
+      "hindi45",
+      "hindi46",
+      "hindi47"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi46",
+    "en": "Find Warrior",
+    "hi": "चुनें — क्ष • क्षत्रिय",
+    "options": [
+      "hindi46",
+      "hindi47",
+      "hindi48"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi47",
+    "en": "Find Trident",
+    "hi": "चुनें — त्र • त्रिशूल",
+    "options": [
+      "hindi47",
+      "hindi48",
+      "hindi49"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi48",
+    "en": "Find Knowledge",
+    "hi": "चुनें — ज्ञ • ज्ञान",
+    "options": [
+      "hindi48",
+      "hindi49",
+      "hindi0"
+    ]
+  },
+  {
+    "topic": "hindi",
+    "answer": "hindi49",
+    "en": "Find Class",
+    "hi": "चुनें — श्र • श्रेणी",
+    "options": [
+      "hindi49",
+      "hindi0",
+      "hindi1"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers0",
+    "en": "Find One",
+    "hi": "चुनें — एक",
+    "options": [
+      "numbers0",
+      "numbers1",
+      "numbers2"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers1",
+    "en": "Find Two",
+    "hi": "चुनें — दो",
+    "options": [
+      "numbers1",
+      "numbers2",
+      "numbers3"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers2",
+    "en": "Find Three",
+    "hi": "चुनें — तीन",
+    "options": [
+      "numbers2",
+      "numbers3",
+      "numbers4"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers3",
+    "en": "Find Four",
+    "hi": "चुनें — चार",
+    "options": [
+      "numbers3",
+      "numbers4",
+      "numbers5"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers4",
+    "en": "Find Five",
+    "hi": "चुनें — पाँच",
+    "options": [
+      "numbers4",
+      "numbers5",
+      "numbers6"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers5",
+    "en": "Find Six",
+    "hi": "चुनें — छह",
+    "options": [
+      "numbers5",
+      "numbers6",
+      "numbers7"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers6",
+    "en": "Find Seven",
+    "hi": "चुनें — सात",
+    "options": [
+      "numbers6",
+      "numbers7",
+      "numbers8"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers7",
+    "en": "Find Eight",
+    "hi": "चुनें — आठ",
+    "options": [
+      "numbers7",
+      "numbers8",
+      "numbers9"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers8",
+    "en": "Find Nine",
+    "hi": "चुनें — नौ",
+    "options": [
+      "numbers8",
+      "numbers9",
+      "numbers10"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers9",
+    "en": "Find Ten",
+    "hi": "चुनें — दस",
+    "options": [
+      "numbers9",
+      "numbers10",
+      "numbers11"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers10",
+    "en": "Find Eleven",
+    "hi": "चुनें — ग्यारह",
+    "options": [
+      "numbers10",
+      "numbers11",
+      "numbers12"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers11",
+    "en": "Find Twelve",
+    "hi": "चुनें — बारह",
+    "options": [
+      "numbers11",
+      "numbers12",
+      "numbers13"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers12",
+    "en": "Find Thirteen",
+    "hi": "चुनें — तेरह",
+    "options": [
+      "numbers12",
+      "numbers13",
+      "numbers14"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers13",
+    "en": "Find Fourteen",
+    "hi": "चुनें — चौदह",
+    "options": [
+      "numbers13",
+      "numbers14",
+      "numbers15"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers14",
+    "en": "Find Fifteen",
+    "hi": "चुनें — पंद्रह",
+    "options": [
+      "numbers14",
+      "numbers15",
+      "numbers16"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers15",
+    "en": "Find Sixteen",
+    "hi": "चुनें — सोलह",
+    "options": [
+      "numbers15",
+      "numbers16",
+      "numbers17"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers16",
+    "en": "Find Seventeen",
+    "hi": "चुनें — सत्रह",
+    "options": [
+      "numbers16",
+      "numbers17",
+      "numbers18"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers17",
+    "en": "Find Eighteen",
+    "hi": "चुनें — अठारह",
+    "options": [
+      "numbers17",
+      "numbers18",
+      "numbers19"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers18",
+    "en": "Find Nineteen",
+    "hi": "चुनें — उन्नीस",
+    "options": [
+      "numbers18",
+      "numbers19",
+      "numbers20"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers19",
+    "en": "Find Twenty",
+    "hi": "चुनें — बीस",
+    "options": [
+      "numbers19",
+      "numbers20",
+      "numbers21"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers20",
+    "en": "Find Twenty One",
+    "hi": "चुनें — इक्कीस",
+    "options": [
+      "numbers20",
+      "numbers21",
+      "numbers22"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers21",
+    "en": "Find Twenty Two",
+    "hi": "चुनें — बाईस",
+    "options": [
+      "numbers21",
+      "numbers22",
+      "numbers23"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers22",
+    "en": "Find Twenty Three",
+    "hi": "चुनें — तेईस",
+    "options": [
+      "numbers22",
+      "numbers23",
+      "numbers24"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers23",
+    "en": "Find Twenty Four",
+    "hi": "चुनें — चौबीस",
+    "options": [
+      "numbers23",
+      "numbers24",
+      "numbers25"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers24",
+    "en": "Find Twenty Five",
+    "hi": "चुनें — पच्चीस",
+    "options": [
+      "numbers24",
+      "numbers25",
+      "numbers26"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers25",
+    "en": "Find Twenty Six",
+    "hi": "चुनें — छब्बीस",
+    "options": [
+      "numbers25",
+      "numbers26",
+      "numbers27"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers26",
+    "en": "Find Twenty Seven",
+    "hi": "चुनें — सत्ताईस",
+    "options": [
+      "numbers26",
+      "numbers27",
+      "numbers28"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers27",
+    "en": "Find Twenty Eight",
+    "hi": "चुनें — अट्ठाईस",
+    "options": [
+      "numbers27",
+      "numbers28",
+      "numbers29"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers28",
+    "en": "Find Twenty Nine",
+    "hi": "चुनें — उनतीस",
+    "options": [
+      "numbers28",
+      "numbers29",
+      "numbers30"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers29",
+    "en": "Find Thirty",
+    "hi": "चुनें — तीस",
+    "options": [
+      "numbers29",
+      "numbers30",
+      "numbers31"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers30",
+    "en": "Find Thirty One",
+    "hi": "चुनें — इकतीस",
+    "options": [
+      "numbers30",
+      "numbers31",
+      "numbers32"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers31",
+    "en": "Find Thirty Two",
+    "hi": "चुनें — बत्तीस",
+    "options": [
+      "numbers31",
+      "numbers32",
+      "numbers33"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers32",
+    "en": "Find Thirty Three",
+    "hi": "चुनें — तैंतीस",
+    "options": [
+      "numbers32",
+      "numbers33",
+      "numbers34"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers33",
+    "en": "Find Thirty Four",
+    "hi": "चुनें — चौंतीस",
+    "options": [
+      "numbers33",
+      "numbers34",
+      "numbers35"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers34",
+    "en": "Find Thirty Five",
+    "hi": "चुनें — पैंतीस",
+    "options": [
+      "numbers34",
+      "numbers35",
+      "numbers36"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers35",
+    "en": "Find Thirty Six",
+    "hi": "चुनें — छत्तीस",
+    "options": [
+      "numbers35",
+      "numbers36",
+      "numbers37"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers36",
+    "en": "Find Thirty Seven",
+    "hi": "चुनें — सैंतीस",
+    "options": [
+      "numbers36",
+      "numbers37",
+      "numbers38"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers37",
+    "en": "Find Thirty Eight",
+    "hi": "चुनें — अड़तीस",
+    "options": [
+      "numbers37",
+      "numbers38",
+      "numbers39"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers38",
+    "en": "Find Thirty Nine",
+    "hi": "चुनें — उनतालीस",
+    "options": [
+      "numbers38",
+      "numbers39",
+      "numbers40"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers39",
+    "en": "Find Forty",
+    "hi": "चुनें — चालीस",
+    "options": [
+      "numbers39",
+      "numbers40",
+      "numbers41"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers40",
+    "en": "Find Forty One",
+    "hi": "चुनें — इकतालीस",
+    "options": [
+      "numbers40",
+      "numbers41",
+      "numbers42"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers41",
+    "en": "Find Forty Two",
+    "hi": "चुनें — बयालीस",
+    "options": [
+      "numbers41",
+      "numbers42",
+      "numbers43"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers42",
+    "en": "Find Forty Three",
+    "hi": "चुनें — तैंतालीस",
+    "options": [
+      "numbers42",
+      "numbers43",
+      "numbers44"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers43",
+    "en": "Find Forty Four",
+    "hi": "चुनें — चवालीस",
+    "options": [
+      "numbers43",
+      "numbers44",
+      "numbers45"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers44",
+    "en": "Find Forty Five",
+    "hi": "चुनें — पैंतालीस",
+    "options": [
+      "numbers44",
+      "numbers45",
+      "numbers46"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers45",
+    "en": "Find Forty Six",
+    "hi": "चुनें — छियालीस",
+    "options": [
+      "numbers45",
+      "numbers46",
+      "numbers47"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers46",
+    "en": "Find Forty Seven",
+    "hi": "चुनें — सैंतालीस",
+    "options": [
+      "numbers46",
+      "numbers47",
+      "numbers48"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers47",
+    "en": "Find Forty Eight",
+    "hi": "चुनें — अड़तालीस",
+    "options": [
+      "numbers47",
+      "numbers48",
+      "numbers49"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers48",
+    "en": "Find Forty Nine",
+    "hi": "चुनें — उनचास",
+    "options": [
+      "numbers48",
+      "numbers49",
+      "numbers50"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers49",
+    "en": "Find Fifty",
+    "hi": "चुनें — पचास",
+    "options": [
+      "numbers49",
+      "numbers50",
+      "numbers51"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers50",
+    "en": "Find Fifty One",
+    "hi": "चुनें — इक्यावन",
+    "options": [
+      "numbers50",
+      "numbers51",
+      "numbers52"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers51",
+    "en": "Find Fifty Two",
+    "hi": "चुनें — बावन",
+    "options": [
+      "numbers51",
+      "numbers52",
+      "numbers53"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers52",
+    "en": "Find Fifty Three",
+    "hi": "चुनें — तिरपन",
+    "options": [
+      "numbers52",
+      "numbers53",
+      "numbers54"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers53",
+    "en": "Find Fifty Four",
+    "hi": "चुनें — चौवन",
+    "options": [
+      "numbers53",
+      "numbers54",
+      "numbers55"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers54",
+    "en": "Find Fifty Five",
+    "hi": "चुनें — पचपन",
+    "options": [
+      "numbers54",
+      "numbers55",
+      "numbers56"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers55",
+    "en": "Find Fifty Six",
+    "hi": "चुनें — छप्पन",
+    "options": [
+      "numbers55",
+      "numbers56",
+      "numbers57"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers56",
+    "en": "Find Fifty Seven",
+    "hi": "चुनें — सत्तावन",
+    "options": [
+      "numbers56",
+      "numbers57",
+      "numbers58"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers57",
+    "en": "Find Fifty Eight",
+    "hi": "चुनें — अट्ठावन",
+    "options": [
+      "numbers57",
+      "numbers58",
+      "numbers59"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers58",
+    "en": "Find Fifty Nine",
+    "hi": "चुनें — उनसठ",
+    "options": [
+      "numbers58",
+      "numbers59",
+      "numbers60"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers59",
+    "en": "Find Sixty",
+    "hi": "चुनें — साठ",
+    "options": [
+      "numbers59",
+      "numbers60",
+      "numbers61"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers60",
+    "en": "Find Sixty One",
+    "hi": "चुनें — इकसठ",
+    "options": [
+      "numbers60",
+      "numbers61",
+      "numbers62"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers61",
+    "en": "Find Sixty Two",
+    "hi": "चुनें — बासठ",
+    "options": [
+      "numbers61",
+      "numbers62",
+      "numbers63"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers62",
+    "en": "Find Sixty Three",
+    "hi": "चुनें — तिरसठ",
+    "options": [
+      "numbers62",
+      "numbers63",
+      "numbers64"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers63",
+    "en": "Find Sixty Four",
+    "hi": "चुनें — चौंसठ",
+    "options": [
+      "numbers63",
+      "numbers64",
+      "numbers65"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers64",
+    "en": "Find Sixty Five",
+    "hi": "चुनें — पैंसठ",
+    "options": [
+      "numbers64",
+      "numbers65",
+      "numbers66"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers65",
+    "en": "Find Sixty Six",
+    "hi": "चुनें — छियासठ",
+    "options": [
+      "numbers65",
+      "numbers66",
+      "numbers67"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers66",
+    "en": "Find Sixty Seven",
+    "hi": "चुनें — सड़सठ",
+    "options": [
+      "numbers66",
+      "numbers67",
+      "numbers68"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers67",
+    "en": "Find Sixty Eight",
+    "hi": "चुनें — अड़सठ",
+    "options": [
+      "numbers67",
+      "numbers68",
+      "numbers69"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers68",
+    "en": "Find Sixty Nine",
+    "hi": "चुनें — उनहत्तर",
+    "options": [
+      "numbers68",
+      "numbers69",
+      "numbers70"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers69",
+    "en": "Find Seventy",
+    "hi": "चुनें — सत्तर",
+    "options": [
+      "numbers69",
+      "numbers70",
+      "numbers71"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers70",
+    "en": "Find Seventy One",
+    "hi": "चुनें — इकहत्तर",
+    "options": [
+      "numbers70",
+      "numbers71",
+      "numbers72"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers71",
+    "en": "Find Seventy Two",
+    "hi": "चुनें — बहत्तर",
+    "options": [
+      "numbers71",
+      "numbers72",
+      "numbers73"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers72",
+    "en": "Find Seventy Three",
+    "hi": "चुनें — तिहत्तर",
+    "options": [
+      "numbers72",
+      "numbers73",
+      "numbers74"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers73",
+    "en": "Find Seventy Four",
+    "hi": "चुनें — चौहत्तर",
+    "options": [
+      "numbers73",
+      "numbers74",
+      "numbers75"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers74",
+    "en": "Find Seventy Five",
+    "hi": "चुनें — पचहत्तर",
+    "options": [
+      "numbers74",
+      "numbers75",
+      "numbers76"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers75",
+    "en": "Find Seventy Six",
+    "hi": "चुनें — छिहत्तर",
+    "options": [
+      "numbers75",
+      "numbers76",
+      "numbers77"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers76",
+    "en": "Find Seventy Seven",
+    "hi": "चुनें — सतहत्तर",
+    "options": [
+      "numbers76",
+      "numbers77",
+      "numbers78"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers77",
+    "en": "Find Seventy Eight",
+    "hi": "चुनें — अठहत्तर",
+    "options": [
+      "numbers77",
+      "numbers78",
+      "numbers79"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers78",
+    "en": "Find Seventy Nine",
+    "hi": "चुनें — उनासी",
+    "options": [
+      "numbers78",
+      "numbers79",
+      "numbers80"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers79",
+    "en": "Find Eighty",
+    "hi": "चुनें — अस्सी",
+    "options": [
+      "numbers79",
+      "numbers80",
+      "numbers81"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers80",
+    "en": "Find Eighty One",
+    "hi": "चुनें — इक्यासी",
+    "options": [
+      "numbers80",
+      "numbers81",
+      "numbers82"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers81",
+    "en": "Find Eighty Two",
+    "hi": "चुनें — बयासी",
+    "options": [
+      "numbers81",
+      "numbers82",
+      "numbers83"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers82",
+    "en": "Find Eighty Three",
+    "hi": "चुनें — तिरासी",
+    "options": [
+      "numbers82",
+      "numbers83",
+      "numbers84"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers83",
+    "en": "Find Eighty Four",
+    "hi": "चुनें — चौरासी",
+    "options": [
+      "numbers83",
+      "numbers84",
+      "numbers85"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers84",
+    "en": "Find Eighty Five",
+    "hi": "चुनें — पचासी",
+    "options": [
+      "numbers84",
+      "numbers85",
+      "numbers86"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers85",
+    "en": "Find Eighty Six",
+    "hi": "चुनें — छियासी",
+    "options": [
+      "numbers85",
+      "numbers86",
+      "numbers87"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers86",
+    "en": "Find Eighty Seven",
+    "hi": "चुनें — सत्तासी",
+    "options": [
+      "numbers86",
+      "numbers87",
+      "numbers88"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers87",
+    "en": "Find Eighty Eight",
+    "hi": "चुनें — अट्ठासी",
+    "options": [
+      "numbers87",
+      "numbers88",
+      "numbers89"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers88",
+    "en": "Find Eighty Nine",
+    "hi": "चुनें — नवासी",
+    "options": [
+      "numbers88",
+      "numbers89",
+      "numbers90"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers89",
+    "en": "Find Ninety",
+    "hi": "चुनें — नब्बे",
+    "options": [
+      "numbers89",
+      "numbers90",
+      "numbers91"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers90",
+    "en": "Find Ninety One",
+    "hi": "चुनें — इक्यानवे",
+    "options": [
+      "numbers90",
+      "numbers91",
+      "numbers92"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers91",
+    "en": "Find Ninety Two",
+    "hi": "चुनें — बानवे",
+    "options": [
+      "numbers91",
+      "numbers92",
+      "numbers93"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers92",
+    "en": "Find Ninety Three",
+    "hi": "चुनें — तिरानवे",
+    "options": [
+      "numbers92",
+      "numbers93",
+      "numbers94"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers93",
+    "en": "Find Ninety Four",
+    "hi": "चुनें — चौरानवे",
+    "options": [
+      "numbers93",
+      "numbers94",
+      "numbers95"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers94",
+    "en": "Find Ninety Five",
+    "hi": "चुनें — पंचानवे",
+    "options": [
+      "numbers94",
+      "numbers95",
+      "numbers96"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers95",
+    "en": "Find Ninety Six",
+    "hi": "चुनें — छियानवे",
+    "options": [
+      "numbers95",
+      "numbers96",
+      "numbers97"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers96",
+    "en": "Find Ninety Seven",
+    "hi": "चुनें — सत्तानवे",
+    "options": [
+      "numbers96",
+      "numbers97",
+      "numbers98"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers97",
+    "en": "Find Ninety Eight",
+    "hi": "चुनें — अट्ठानवे",
+    "options": [
+      "numbers97",
+      "numbers98",
+      "numbers99"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers98",
+    "en": "Find Ninety Nine",
+    "hi": "चुनें — निन्यानवे",
+    "options": [
+      "numbers98",
+      "numbers99",
+      "numbers0"
+    ]
+  },
+  {
+    "topic": "numbers",
+    "answer": "numbers99",
+    "en": "Find One hundred",
+    "hi": "चुनें — सौ",
+    "options": [
+      "numbers99",
+      "numbers0",
+      "numbers1"
+    ]
+  },
+  {
+    "topic": "animals",
+    "answer": "animals0",
+    "en": "Find Dog",
+    "hi": "चुनें — कुत्ता",
+    "options": [
+      "animals0",
+      "animals1",
+      "animals2"
+    ]
+  },
+  {
+    "topic": "animals",
+    "answer": "animals1",
+    "en": "Find Cat",
+    "hi": "चुनें — बिल्ली",
+    "options": [
+      "animals1",
+      "animals2",
+      "animals3"
+    ]
+  },
+  {
+    "topic": "animals",
+    "answer": "animals2",
+    "en": "Find Tiger",
+    "hi": "चुनें — बाघ",
+    "options": [
+      "animals2",
+      "animals3",
+      "animals4"
+    ]
+  },
+  {
+    "topic": "animals",
+    "answer": "animals3",
+    "en": "Find Monkey",
+    "hi": "चुनें — बंदर",
+    "options": [
+      "animals3",
+      "animals4",
+      "animals5"
+    ]
+  },
+  {
+    "topic": "animals",
+    "answer": "animals4",
+    "en": "Find Elephant",
+    "hi": "चुनें — हाथी",
+    "options": [
+      "animals4",
+      "animals5",
+      "animals6"
+    ]
+  },
+  {
+    "topic": "animals",
+    "answer": "animals5",
+    "en": "Find Cow",
+    "hi": "चुनें — गाय",
+    "options": [
+      "animals5",
+      "animals6",
+      "animals7"
+    ]
+  },
+  {
+    "topic": "animals",
+    "answer": "animals6",
+    "en": "Find Rabbit",
+    "hi": "चुनें — खरगोश",
+    "options": [
+      "animals6",
+      "animals7",
+      "animals0"
+    ]
+  },
+  {
+    "topic": "animals",
+    "answer": "animals7",
+    "en": "Find Lion",
+    "hi": "चुनें — शेर",
+    "options": [
+      "animals7",
+      "animals0",
+      "animals1"
+    ]
+  },
+  {
+    "topic": "birds",
+    "answer": "birds0",
+    "en": "Find Parrot",
+    "hi": "चुनें — तोता",
+    "options": [
+      "birds0",
+      "birds1",
+      "birds2"
+    ]
+  },
+  {
+    "topic": "birds",
+    "answer": "birds1",
+    "en": "Find Peacock",
+    "hi": "चुनें — मोर",
+    "options": [
+      "birds1",
+      "birds2",
+      "birds3"
+    ]
+  },
+  {
+    "topic": "birds",
+    "answer": "birds2",
+    "en": "Find Swan",
+    "hi": "चुनें — हंस",
+    "options": [
+      "birds2",
+      "birds3",
+      "birds4"
+    ]
+  },
+  {
+    "topic": "birds",
+    "answer": "birds3",
+    "en": "Find Owl",
+    "hi": "चुनें — उल्लू",
+    "options": [
+      "birds3",
+      "birds4",
+      "birds5"
+    ]
+  },
+  {
+    "topic": "birds",
+    "answer": "birds4",
+    "en": "Find Rooster",
+    "hi": "चुनें — मुर्गा",
+    "options": [
+      "birds4",
+      "birds5",
+      "birds0"
+    ]
+  },
+  {
+    "topic": "birds",
+    "answer": "birds5",
+    "en": "Find Duck",
+    "hi": "चुनें — बत्तख",
+    "options": [
+      "birds5",
+      "birds0",
+      "birds1"
+    ]
+  },
+  {
+    "topic": "fruits",
+    "answer": "fruits0",
+    "en": "Find Apple",
+    "hi": "चुनें — सेब",
+    "options": [
+      "fruits0",
+      "fruits1",
+      "fruits2"
+    ]
+  },
+  {
+    "topic": "fruits",
+    "answer": "fruits1",
+    "en": "Find Mango",
+    "hi": "चुनें — आम",
+    "options": [
+      "fruits1",
+      "fruits2",
+      "fruits3"
+    ]
+  },
+  {
+    "topic": "fruits",
+    "answer": "fruits2",
+    "en": "Find Grapes",
+    "hi": "चुनें — अंगूर",
+    "options": [
+      "fruits2",
+      "fruits3",
+      "fruits4"
+    ]
+  },
+  {
+    "topic": "fruits",
+    "answer": "fruits3",
+    "en": "Find Banana",
+    "hi": "चुनें — केला",
+    "options": [
+      "fruits3",
+      "fruits4",
+      "fruits5"
+    ]
+  },
+  {
+    "topic": "fruits",
+    "answer": "fruits4",
+    "en": "Find Watermelon",
+    "hi": "चुनें — तरबूज",
+    "options": [
+      "fruits4",
+      "fruits5",
+      "fruits0"
+    ]
+  },
+  {
+    "topic": "fruits",
+    "answer": "fruits5",
+    "en": "Find Pineapple",
+    "hi": "चुनें — अनानास",
+    "options": [
+      "fruits5",
+      "fruits0",
+      "fruits1"
+    ]
+  },
+  {
+    "topic": "veg",
+    "answer": "veg0",
+    "en": "Find Carrot",
+    "hi": "चुनें — गाजर",
+    "options": [
+      "veg0",
+      "veg1",
+      "veg2"
+    ]
+  },
+  {
+    "topic": "veg",
+    "answer": "veg1",
+    "en": "Find Potato",
+    "hi": "चुनें — आलू",
+    "options": [
+      "veg1",
+      "veg2",
+      "veg3"
+    ]
+  },
+  {
+    "topic": "veg",
+    "answer": "veg2",
+    "en": "Find Eggplant",
+    "hi": "चुनें — बैंगन",
+    "options": [
+      "veg2",
+      "veg3",
+      "veg4"
+    ]
+  },
+  {
+    "topic": "veg",
+    "answer": "veg3",
+    "en": "Find Onion",
+    "hi": "चुनें — प्याज़",
+    "options": [
+      "veg3",
+      "veg4",
+      "veg5"
+    ]
+  },
+  {
+    "topic": "veg",
+    "answer": "veg4",
+    "en": "Find Cucumber",
+    "hi": "चुनें — खीरा",
+    "options": [
+      "veg4",
+      "veg5",
+      "veg0"
+    ]
+  },
+  {
+    "topic": "veg",
+    "answer": "veg5",
+    "en": "Find Garlic",
+    "hi": "चुनें — लहसुन",
+    "options": [
+      "veg5",
+      "veg0",
+      "veg1"
+    ]
+  },
+  {
+    "topic": "colors",
+    "answer": "colors0",
+    "en": "Find Red",
+    "hi": "चुनें — लाल",
+    "options": [
+      "colors0",
+      "colors1",
+      "colors2"
+    ]
+  },
+  {
+    "topic": "colors",
+    "answer": "colors1",
+    "en": "Find Blue",
+    "hi": "चुनें — नीला",
+    "options": [
+      "colors1",
+      "colors2",
+      "colors3"
+    ]
+  },
+  {
+    "topic": "colors",
+    "answer": "colors2",
+    "en": "Find Green",
+    "hi": "चुनें — हरा",
+    "options": [
+      "colors2",
+      "colors3",
+      "colors4"
+    ]
+  },
+  {
+    "topic": "colors",
+    "answer": "colors3",
+    "en": "Find Yellow",
+    "hi": "चुनें — पीला",
+    "options": [
+      "colors3",
+      "colors4",
+      "colors5"
+    ]
+  },
+  {
+    "topic": "colors",
+    "answer": "colors4",
+    "en": "Find Orange",
+    "hi": "चुनें — नारंगी",
+    "options": [
+      "colors4",
+      "colors5",
+      "colors0"
+    ]
+  },
+  {
+    "topic": "colors",
+    "answer": "colors5",
+    "en": "Find Purple",
+    "hi": "चुनें — बैंगनी",
+    "options": [
+      "colors5",
+      "colors0",
+      "colors1"
+    ]
+  },
+  {
+    "topic": "shapes",
+    "answer": "shapes0",
+    "en": "Find Circle",
+    "hi": "चुनें — वृत्त",
+    "options": [
+      "shapes0",
+      "shapes1",
+      "shapes2"
+    ]
+  },
+  {
+    "topic": "shapes",
+    "answer": "shapes1",
+    "en": "Find Square",
+    "hi": "चुनें — वर्ग",
+    "options": [
+      "shapes1",
+      "shapes2",
+      "shapes3"
+    ]
+  },
+  {
+    "topic": "shapes",
+    "answer": "shapes2",
+    "en": "Find Triangle",
+    "hi": "चुनें — त्रिभुज",
+    "options": [
+      "shapes2",
+      "shapes3",
+      "shapes4"
+    ]
+  },
+  {
+    "topic": "shapes",
+    "answer": "shapes3",
+    "en": "Find Diamond",
+    "hi": "चुनें — हीराकार",
+    "options": [
+      "shapes3",
+      "shapes4",
+      "shapes5"
+    ]
+  },
+  {
+    "topic": "shapes",
+    "answer": "shapes4",
+    "en": "Find Star",
+    "hi": "चुनें — तारा",
+    "options": [
+      "shapes4",
+      "shapes5",
+      "shapes0"
+    ]
+  },
+  {
+    "topic": "shapes",
+    "answer": "shapes5",
+    "en": "Find Heart",
+    "hi": "चुनें — दिल",
+    "options": [
+      "shapes5",
+      "shapes0",
+      "shapes1"
+    ]
+  },
+  {
+    "topic": "travel",
+    "answer": "travel0",
+    "en": "Find Car",
+    "hi": "चुनें — कार",
+    "options": [
+      "travel0",
+      "travel1",
+      "travel2"
+    ]
+  },
+  {
+    "topic": "travel",
+    "answer": "travel1",
+    "en": "Find Bicycle",
+    "hi": "चुनें — साइकिल",
+    "options": [
+      "travel1",
+      "travel2",
+      "travel3"
+    ]
+  },
+  {
+    "topic": "travel",
+    "answer": "travel2",
+    "en": "Find Train",
+    "hi": "चुनें — रेलगाड़ी",
+    "options": [
+      "travel2",
+      "travel3",
+      "travel4"
+    ]
+  },
+  {
+    "topic": "travel",
+    "answer": "travel3",
+    "en": "Find Plane",
+    "hi": "चुनें — हवाई जहाज़",
+    "options": [
+      "travel3",
+      "travel4",
+      "travel5"
+    ]
+  },
+  {
+    "topic": "travel",
+    "answer": "travel4",
+    "en": "Find Bus",
+    "hi": "चुनें — बस",
+    "options": [
+      "travel4",
+      "travel5",
+      "travel0"
+    ]
+  },
+  {
+    "topic": "travel",
+    "answer": "travel5",
+    "en": "Find Ship",
+    "hi": "चुनें — जहाज़",
+    "options": [
+      "travel5",
+      "travel0",
+      "travel1"
+    ]
+  },
+  {
+    "topic": "body",
+    "answer": "body0",
+    "en": "Find Eyes",
+    "hi": "चुनें — आँखें",
+    "options": [
+      "body0",
+      "body1",
+      "body2"
+    ]
+  },
+  {
+    "topic": "body",
+    "answer": "body1",
+    "en": "Find Nose",
+    "hi": "चुनें — नाक",
+    "options": [
+      "body1",
+      "body2",
+      "body3"
+    ]
+  },
+  {
+    "topic": "body",
+    "answer": "body2",
+    "en": "Find Ear",
+    "hi": "चुनें — कान",
+    "options": [
+      "body2",
+      "body3",
+      "body4"
+    ]
+  },
+  {
+    "topic": "body",
+    "answer": "body3",
+    "en": "Find Foot",
+    "hi": "चुनें — पैर",
+    "options": [
+      "body3",
+      "body4",
+      "body5"
+    ]
+  },
+  {
+    "topic": "body",
+    "answer": "body4",
+    "en": "Find Hand",
+    "hi": "चुनें — हाथ",
+    "options": [
+      "body4",
+      "body5",
+      "body0"
+    ]
+  },
+  {
+    "topic": "body",
+    "answer": "body5",
+    "en": "Find Tooth",
+    "hi": "चुनें — दाँत",
+    "options": [
+      "body5",
+      "body0",
+      "body1"
+    ]
+  },
+  {
+    "topic": "days",
+    "answer": "days0",
+    "en": "Find Monday",
+    "hi": "चुनें — सोमवार",
+    "options": [
+      "days0",
+      "days1",
+      "days2"
+    ]
+  },
+  {
+    "topic": "days",
+    "answer": "days1",
+    "en": "Find Tuesday",
+    "hi": "चुनें — मंगलवार",
+    "options": [
+      "days1",
+      "days2",
+      "days3"
+    ]
+  },
+  {
+    "topic": "days",
+    "answer": "days2",
+    "en": "Find Wednesday",
+    "hi": "चुनें — बुधवार",
+    "options": [
+      "days2",
+      "days3",
+      "days4"
+    ]
+  },
+  {
+    "topic": "days",
+    "answer": "days3",
+    "en": "Find Thursday",
+    "hi": "चुनें — गुरुवार",
+    "options": [
+      "days3",
+      "days4",
+      "days5"
+    ]
+  },
+  {
+    "topic": "days",
+    "answer": "days4",
+    "en": "Find Friday",
+    "hi": "चुनें — शुक्रवार",
+    "options": [
+      "days4",
+      "days5",
+      "days6"
+    ]
+  },
+  {
+    "topic": "days",
+    "answer": "days5",
+    "en": "Find Saturday",
+    "hi": "चुनें — शनिवार",
+    "options": [
+      "days5",
+      "days6",
+      "days0"
+    ]
+  },
+  {
+    "topic": "days",
+    "answer": "days6",
+    "en": "Find Sunday",
+    "hi": "चुनें — रविवार",
+    "options": [
+      "days6",
+      "days0",
+      "days1"
+    ]
+  },
+  {
+    "topic": "months",
+    "answer": "months0",
+    "en": "Find January",
+    "hi": "चुनें — जनवरी",
+    "options": [
+      "months0",
+      "months1",
+      "months2"
+    ]
+  },
+  {
+    "topic": "months",
+    "answer": "months1",
+    "en": "Find February",
+    "hi": "चुनें — फ़रवरी",
+    "options": [
+      "months1",
+      "months2",
+      "months3"
+    ]
+  },
+  {
+    "topic": "months",
+    "answer": "months2",
+    "en": "Find March",
+    "hi": "चुनें — मार्च",
+    "options": [
+      "months2",
+      "months3",
+      "months4"
+    ]
+  },
+  {
+    "topic": "months",
+    "answer": "months3",
+    "en": "Find April",
+    "hi": "चुनें — अप्रैल",
+    "options": [
+      "months3",
+      "months4",
+      "months5"
+    ]
+  },
+  {
+    "topic": "months",
+    "answer": "months4",
+    "en": "Find May",
+    "hi": "चुनें — मई",
+    "options": [
+      "months4",
+      "months5",
+      "months6"
+    ]
+  },
+  {
+    "topic": "months",
+    "answer": "months5",
+    "en": "Find June",
+    "hi": "चुनें — जून",
+    "options": [
+      "months5",
+      "months6",
+      "months7"
+    ]
+  },
+  {
+    "topic": "months",
+    "answer": "months6",
+    "en": "Find July",
+    "hi": "चुनें — जुलाई",
+    "options": [
+      "months6",
+      "months7",
+      "months8"
+    ]
+  },
+  {
+    "topic": "months",
+    "answer": "months7",
+    "en": "Find August",
+    "hi": "चुनें — अगस्त",
+    "options": [
+      "months7",
+      "months8",
+      "months9"
+    ]
+  },
+  {
+    "topic": "months",
+    "answer": "months8",
+    "en": "Find September",
+    "hi": "चुनें — सितंबर",
+    "options": [
+      "months8",
+      "months9",
+      "months10"
+    ]
+  },
+  {
+    "topic": "months",
+    "answer": "months9",
+    "en": "Find October",
+    "hi": "चुनें — अक्तूबर",
+    "options": [
+      "months9",
+      "months10",
+      "months11"
+    ]
+  },
+  {
+    "topic": "months",
+    "answer": "months10",
+    "en": "Find November",
+    "hi": "चुनें — नवंबर",
+    "options": [
+      "months10",
+      "months11",
+      "months0"
+    ]
+  },
+  {
+    "topic": "months",
+    "answer": "months11",
+    "en": "Find December",
+    "hi": "चुनें — दिसंबर",
+    "options": [
+      "months11",
+      "months0",
+      "months1"
+    ]
+  },
+  {
+    "topic": "seasons",
+    "answer": "seasons0",
+    "en": "Find Spring",
+    "hi": "चुनें — वसंत",
+    "options": [
+      "seasons0",
+      "seasons1",
+      "seasons2"
+    ]
+  },
+  {
+    "topic": "seasons",
+    "answer": "seasons1",
+    "en": "Find Summer",
+    "hi": "चुनें — ग्रीष्म",
+    "options": [
+      "seasons1",
+      "seasons2",
+      "seasons3"
+    ]
+  },
+  {
+    "topic": "seasons",
+    "answer": "seasons2",
+    "en": "Find Monsoon",
+    "hi": "चुनें — वर्षा",
+    "options": [
+      "seasons2",
+      "seasons3",
+      "seasons4"
+    ]
+  },
+  {
+    "topic": "seasons",
+    "answer": "seasons3",
+    "en": "Find Autumn",
+    "hi": "चुनें — शरद",
+    "options": [
+      "seasons3",
+      "seasons4",
+      "seasons5"
+    ]
+  },
+  {
+    "topic": "seasons",
+    "answer": "seasons4",
+    "en": "Find Pre-winter",
+    "hi": "चुनें — हेमंत",
+    "options": [
+      "seasons4",
+      "seasons5",
+      "seasons0"
+    ]
+  },
+  {
+    "topic": "seasons",
+    "answer": "seasons5",
+    "en": "Find Winter",
+    "hi": "चुनें — शिशिर",
+    "options": [
+      "seasons5",
+      "seasons0",
+      "seasons1"
+    ]
+  },
+  {
+    "topic": "math",
+    "answer": "math0",
+    "en": "Find One plus one is two",
+    "hi": "चुनें — एक और एक दो",
+    "options": [
+      "math0",
+      "math1",
+      "math2"
+    ]
+  },
+  {
+    "topic": "math",
+    "answer": "math1",
+    "en": "Find Two plus one is three",
+    "hi": "चुनें — दो और एक तीन",
+    "options": [
+      "math1",
+      "math2",
+      "math3"
+    ]
+  },
+  {
+    "topic": "math",
+    "answer": "math2",
+    "en": "Find Three minus one is two",
+    "hi": "चुनें — तीन में से एक गए तो दो बचे",
+    "options": [
+      "math2",
+      "math3",
+      "math4"
+    ]
+  },
+  {
+    "topic": "math",
+    "answer": "math3",
+    "en": "Find Four minus two is two",
+    "hi": "चुनें — चार में से दो गए तो दो बचे",
+    "options": [
+      "math3",
+      "math4",
+      "math0"
+    ]
+  },
+  {
+    "topic": "math",
+    "answer": "math4",
+    "en": "Find Two plus three is five",
+    "hi": "चुनें — दो और तीन पाँच",
+    "options": [
+      "math4",
+      "math0",
+      "math1"
+    ]
+  },
+  {
+    "topic": "gk",
+    "answer": "gk0",
+    "en": "Find We live on Earth",
+    "hi": "चुनें — हम पृथ्वी पर रहते हैं",
+    "options": [
+      "gk0",
+      "gk1",
+      "gk2"
+    ]
+  },
+  {
+    "topic": "gk",
+    "answer": "gk1",
+    "en": "Find The Sun is a star",
+    "hi": "चुनें — सूर्य एक तारा है",
+    "options": [
+      "gk1",
+      "gk2",
+      "gk3"
+    ]
+  },
+  {
+    "topic": "gk",
+    "answer": "gk2",
+    "en": "Find Bees make honey",
+    "hi": "चुनें — मधुमक्खियाँ शहद बनाती हैं",
+    "options": [
+      "gk2",
+      "gk3",
+      "gk4"
+    ]
+  },
+  {
+    "topic": "gk",
+    "answer": "gk3",
+    "en": "Find Plants need water",
+    "hi": "चुनें — पौधों को पानी चाहिए",
+    "options": [
+      "gk3",
+      "gk4",
+      "gk0"
+    ]
+  },
+  {
+    "topic": "gk",
+    "answer": "gk4",
+    "en": "Find The Moon orbits Earth",
+    "hi": "चुनें — चाँद पृथ्वी का चक्कर लगाता है",
+    "options": [
+      "gk4",
+      "gk0",
+      "gk1"
+    ]
+  }
+]
