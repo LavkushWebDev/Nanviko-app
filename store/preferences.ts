@@ -6,13 +6,15 @@ type Prefs = {
   age: number;
   sound: boolean;
   deviceVoice: boolean;
+  voiceChoiceVersion: number;
   done: boolean;
 };
 const defaults: Prefs = {
   lang: "en",
   age: 0,
   sound: true,
-  deviceVoice: false,
+  deviceVoice: true,
+  voiceChoiceVersion: 1,
   done: false,
 };
 export const usePrefs = create<
@@ -21,17 +23,29 @@ export const usePrefs = create<
   ...defaults,
   error: false,
   set: (patch) => {
-    set(patch);
-    const { lang, age, sound, deviceVoice, done } = usePrefs.getState();
+    set((current) => ({
+      ...patch,
+      voiceChoiceVersion:
+        patch.deviceVoice === undefined ? current.voiceChoiceVersion : 1,
+    }));
+    const { lang, age, sound, deviceVoice, voiceChoiceVersion, done } =
+      usePrefs.getState();
     AsyncStorage.setItem(
       "prefs",
-      JSON.stringify({ lang, age, sound, deviceVoice, done }),
+      JSON.stringify({ lang, age, sound, deviceVoice, voiceChoiceVersion, done }),
     ).catch(() => set({ error: true }));
   },
 }));
 export async function loadPrefs() {
   const raw = await AsyncStorage.getItem("prefs");
-  if (raw) usePrefs.setState(JSON.parse(raw));
+  if (raw) {
+    const saved = JSON.parse(raw);
+    if (saved.voiceChoiceVersion !== 1) {
+      saved.deviceVoice = true;
+      saved.voiceChoiceVersion = 1;
+    }
+    usePrefs.setState(saved);
+  }
 }
 export function useText() {
   const l = usePrefs((x) => x.lang);

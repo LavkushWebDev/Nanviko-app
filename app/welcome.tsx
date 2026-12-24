@@ -12,12 +12,12 @@ import { pastel } from "@/constants/theme";
 import { BackHandler } from "react-native";
 import { useEffect } from "react";
 export default function Welcome() {
-  const [step, go] = useState(0),
+  const [step, go] = useState(1),
     set = usePrefs((s) => s.set),
     t = useText();
   useEffect(() => {
     const sub = BackHandler.addEventListener("hardwareBackPress", () => {
-      if (!step) return false;
+      if (step <= 1) return false;
       go(step - 1);
       return true;
     });
@@ -28,29 +28,12 @@ export default function Welcome() {
       <T center bold size={36}>
         Nanviko
       </T>
-      <ProgressBar value={(step + 1) / 4} />
+      <ProgressBar value={step / 3} />
       <MascotCard
         title={t("Hi, I’m Niko!", "मैं निको हूँ!")}
         subtitle={t("Little Minds, Big Dreams", "नन्हे मन, बड़े सपने")}
       />
-      {step === 0 ? (
-        <>
-          <T bold center size={24}>
-            Choose a language
-          </T>
-          <T center>भाषा चुनें</T>
-          {(["en", "hi"] as const).map((lang) => (
-            <AppButton
-              key={lang}
-              label={lang === "en" ? "English" : "हिन्दी"}
-              onPress={() => {
-                set({ lang });
-                go(1);
-              }}
-            />
-          ))}
-        </>
-      ) : step === 3 ? (
+      {step === 3 ? (
         <>
           <T center bold size={26}>
             {t("How old are you?", "आप कितने साल के हैं?")}
@@ -79,7 +62,7 @@ export default function Welcome() {
           <AppButton label={t("Next", "आगे")} onPress={() => go(step + 1)} />
         </>
       )}
-      {step > 0 && (
+      {step > 1 && (
         <AppButton
           bg={pastel[2]}
           label={t("Back", "पीछे")}

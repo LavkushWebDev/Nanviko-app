@@ -283,6 +283,7 @@ export default function Home() {
   const continuePulse = useRef(new Animated.Value(0)).current;
   const sparkleAnim = useRef(new Animated.Value(0)).current;
   const dailyPulse = useRef(new Animated.Value(0)).current;
+  const mascotFloat = useRef(new Animated.Value(0)).current;
   const cardFloats = useRef(
     featured.map(() => new Animated.Value(0)),
   ).current;
@@ -315,13 +316,14 @@ export default function Home() {
       makeYoyo(continuePulse, 1300),
       makeYoyo(sparkleAnim, 950),
       makeYoyo(dailyPulse, 1450, 300),
+      makeYoyo(mascotFloat, 1750, 180),
       ...cardFloats.map((anim, i) => makeYoyo(anim, 1400 + i * 180, i * 240)),
     ];
     loops.forEach((loop) => loop.start());
     return () => {
       loops.forEach((loop) => loop.stop());
     };
-  }, [continuePulse, sparkleAnim, dailyPulse, cardFloats, isNative]);
+  }, [continuePulse, sparkleAnim, dailyPulse, mascotFloat, cardFloats, isNative]);
 
   const continueScale = continuePulse.interpolate({
     inputRange: [0, 1],
@@ -342,6 +344,14 @@ export default function Home() {
   const dailyScale = dailyPulse.interpolate({
     inputRange: [0, 1],
     outputRange: [1, 1.045],
+  });
+  const mascotY = mascotFloat.interpolate({
+    inputRange: [0, 1],
+    outputRange: [0, -7],
+  });
+  const mascotTilt = mascotFloat.interpolate({
+    inputRange: [0, 1],
+    outputRange: ["-2deg", "2deg"],
   });
 
   return (
@@ -422,9 +432,11 @@ export default function Home() {
             </T>
           </View>
           <HeroRainbowBackdrop />
-          <View style={styles.heroRive}>
+          <Animated.View
+            style={[styles.heroRive, { transform: [{ translateY: mascotY }, { rotate: mascotTilt }] }]}
+          >
             <Niko size={142} mood="wave" />
-          </View>
+          </Animated.View>
         </RAnimated.View>
 
         {/* Continue / Start Pill Button */}

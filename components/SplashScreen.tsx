@@ -3,10 +3,13 @@ import {
   Animated,
   Easing,
   Platform,
+  Pressable,
   StyleSheet,
   useWindowDimensions,
   View,
 } from "react-native";
+import { Volume2 } from "lucide-react-native";
+import * as Speech from "expo-speech";
 import Svg, {
   Circle,
   Defs,
@@ -19,7 +22,8 @@ import Svg, {
   Stop,
   Text as SvgText,
 } from "react-native-svg";
-import { AppButton } from "@/components/ui";
+import { AppButton, T } from "@/components/ui";
+import { Lang } from "@/types";
 
 const RAINBOW_BANDS = [
   {
@@ -247,11 +251,17 @@ export function SplashScreen({
   onRetry,
   fontsLoaded,
   onAnimationComplete,
+  showLanguagePicker,
+  soundEnabled,
+  onLanguageSelect,
 }: {
   failed: boolean;
   onRetry: () => void;
   fontsLoaded: boolean;
   onAnimationComplete?: () => void;
+  showLanguagePicker: boolean;
+  soundEnabled: boolean;
+  onLanguageSelect: (lang: Lang) => void;
 }) {
   const { width, height } = useWindowDimensions();
   const isNative = Platform.OS !== "web";
@@ -282,6 +292,39 @@ export function SplashScreen({
   const orbAnims = useRef(
     RAINBOW_ORBS.map(() => new Animated.Value(0)),
   ).current;
+  const [choosingLanguage, setChoosingLanguage] = useState<Lang | null>(null);
+  const languageScales = useRef({
+    en: new Animated.Value(1),
+    hi: new Animated.Value(1),
+  }).current;
+
+  const chooseLanguage = (lang: Lang) => {
+    if (choosingLanguage) return;
+    setChoosingLanguage(lang);
+    if (soundEnabled) {
+      Speech.stop();
+      Speech.speak(lang === "en" ? "English" : "हिन्दी", {
+        language: lang === "en" ? "en-IN" : "hi-IN",
+        rate: 0.88,
+      });
+    }
+    Animated.sequence([
+      Animated.spring(languageScales[lang], {
+        toValue: 1.1,
+        friction: 3,
+        tension: 150,
+        useNativeDriver: isNative,
+      }),
+      Animated.spring(languageScales[lang], {
+        toValue: 1,
+        friction: 4,
+        tension: 140,
+        useNativeDriver: isNative,
+      }),
+    ]).start(({ finished }) => {
+      if (finished) onLanguageSelect(lang);
+    });
+  };
 
   useEffect(() => {
     const makeYoyo = (
@@ -1248,6 +1291,43 @@ export function SplashScreen({
               })}
             </View>
           )}
+          {showLanguagePicker && !failed && (
+            <View style={styles.languagePicker}>
+              <T center bold size={19} color="#5738A3">
+                Choose a language / भाषा चुनें
+              </T>
+              <View style={styles.languageRow}>
+                {([
+                  ["en", "English"],
+                  ["hi", "हिन्दी"],
+                ] as const).map(([lang, label]) => (
+                  <Animated.View
+                    key={lang}
+                    style={{ flex: 1, transform: [{ scale: languageScales[lang] }] }}
+                  >
+                    <Pressable
+                      accessibilityRole="button"
+                      accessibilityLabel={`${label}. ${soundEnabled ? "Tap to hear" : ""}`}
+                      accessibilityState={{ disabled: Boolean(choosingLanguage) }}
+                      disabled={Boolean(choosingLanguage)}
+                      onPress={() => chooseLanguage(lang)}
+                      style={({ pressed }) => [
+                        styles.languageButton,
+                        choosingLanguage === lang && styles.languageButtonSelected,
+                        pressed && styles.languageButtonPressed,
+                      ]}
+                    >
+                      <T center bold size={18} color="#4E3C86">{label}</T>
+                      <View style={styles.languageHint}>
+                        <Volume2 size={14} color="#7759BD" />
+                        <T center size={11} color="#7759BD">Tap to hear</T>
+                      </View>
+                    </Pressable>
+                  </Animated.View>
+                ))}
+              </View>
+            </View>
+          )}
         </View>
       </View>
     </View>
@@ -1330,5 +1410,41 @@ const styles = StyleSheet.create({
   },
   retryWrap: {
     marginTop: 26,
+  },
+  languagePicker: {
+    width: "100%",
+    maxWidth: 330,
+    marginTop: 3,
+    paddingHorizontal: 8,
+    gap: 8,
+  },
+  languageRow: {
+    flexDirection: "row",
+    gap: 12,
+  },
+  languageButton: {
+    minHeight: 62,
+    alignItems: "center",
+    justifyContent: "center",
+    gap: 3,
+    paddingVertical: 8,
+    borderRadius: 18,
+    borderWidth: 2,
+    borderColor: "#FFFFFF",
+    borderBottomWidth: 5,
+    borderBottomColor: "#B9A8E9",
+    backgroundColor: "rgba(255,255,255,0.94)",
+  },
+  languageButtonSelected: {
+    backgroundColor: "#F1EAFD",
+    borderColor: "#C7B5F3",
+  },
+  languageButtonPressed: {
+    opacity: 0.88,
+  },
+  languageHint: {
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 4,
   },
 });

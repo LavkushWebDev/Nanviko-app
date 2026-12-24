@@ -50,7 +50,7 @@ Development builds include the development client. Preview produces an APK for s
 
 The route files live in app. Reusable UI and art live in components. Shared interactions are in features, design tokens in constants, content in data and progress in store and services. AsyncStorage saves age, language, onboarding and audio choices. SQLite records attempts. One completed lesson, story or game earns one star per unique activity. A quiz earns three on its first nonzero result per topic. The daily quiz uses the device date as its key. The unique partial index protects against double awards. Reset clears attempts and stars and retains preferences. Android application data clearing also deletes preferences.
 
-The offline voice is the default. Parents can choose device speech, which checks available voices and falls back to MP3 for missing voices or reported errors. A system TTS service may have its own privacy practices. No drawing is written to disk. The gate is designed to discourage accidental access by young children. It does not authenticate adults.
+The device's offline speech voice is the default and speaks lesson words automatically at a child-friendly pace. Nanviko checks for a matching local voice and falls back to the bundled MP3 clips when one is unavailable or reports an error. Parents can choose the bundled clips in settings. Online voices are not selected. No drawing is written to disk. The gate is designed to discourage accidental access by young children. It does not authenticate adults.
 
 ## Assets and maintenance
 

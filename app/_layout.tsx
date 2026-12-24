@@ -6,6 +6,7 @@ import { useFonts } from "expo-font";
 import { SplashScreen } from "@/components/SplashScreen";
 import { loadPrefs, usePrefs } from "@/store/preferences";
 import { T } from "@/components/ui";
+import { Lang } from "@/types";
 export default function Layout() {
   const [fonts, error] = useFonts({
     Fredoka: require("@expo-google-fonts/fredoka/600SemiBold/Fredoka_600SemiBold.ttf"),
@@ -14,9 +15,12 @@ export default function Layout() {
   });
   const [ready, start] = useState(false),
     [animDone, setAnimDone] = useState(false),
-    [failed, fail] = useState(false);
+    [failed, fail] = useState(false),
+    [splashLanguageChosen, chooseSplashLanguage] = useState(false);
   const done = usePrefs((s) => s.done),
-    storage = usePrefs((s) => s.error);
+    storage = usePrefs((s) => s.error),
+    soundEnabled = usePrefs((s) => s.sound),
+    setPrefs = usePrefs((s) => s.set);
   const onAnimationComplete = useCallback(() => setAnimDone(true), []);
   function init() {
     fail(false);
@@ -25,7 +29,8 @@ export default function Layout() {
       .catch(() => fail(true));
   }
   useEffect(init, []);
-  if (!ready || !animDone || (!fonts && !error))
+  const showLanguagePicker = ready && animDone && !done && !splashLanguageChosen;
+  if (!ready || !animDone || (!fonts && !error) || showLanguagePicker)
     return (
       <>
         <StatusBar style="dark" />
@@ -34,6 +39,12 @@ export default function Layout() {
           onRetry={init}
           fontsLoaded={Boolean(fonts)}
           onAnimationComplete={onAnimationComplete}
+          showLanguagePicker={showLanguagePicker}
+          soundEnabled={soundEnabled}
+          onLanguageSelect={(lang: Lang) => {
+            setPrefs({ lang });
+            chooseSplashLanguage(true);
+          }}
         />
       </>
     );

@@ -1,6 +1,6 @@
 import { useAudioPlayer } from "expo-audio";
 import * as Speech from "expo-speech";
-import { useEffect, useRef } from "react";
+import { useCallback, useEffect, useRef } from "react";
 import { Alert } from "react-native";
 import { usePrefs } from "@/store/preferences";
 import { clips } from "@/data/clips";
@@ -18,7 +18,7 @@ export function useVoice(id: string) {
     },
     [id, player],
   );
-  return async (item: Item, lang: Lang) => {
+  return useCallback(async (item: Item, lang: Lang) => {
     if (!usePrefs.getState().sound) return;
     const n = ++token.current;
     const fallback = () => {
@@ -41,7 +41,7 @@ export function useVoice(id: string) {
       Speech.speak(item[lang], {
         language: voice.language,
         voice: voice.identifier,
-        rate: 0.8,
+        rate: 0.72,
         onError: fallback,
       });
     } catch {
@@ -51,5 +51,5 @@ export function useVoice(id: string) {
         Alert.alert("Audio unavailable / आवाज़ उपलब्ध नहीं है");
       }
     }
-  };
+  }, [player]);
 }

@@ -17,6 +17,7 @@ import { c, pastel } from "@/constants/theme";
 import { record, useProgress } from "@/store/progress";
 import { useVoice } from "@/hooks/useVoice";
 import { View } from "react-native";
+import { useEffect } from "react";
 export default function Lesson() {
   const { id } = useLocalSearchParams<{ id: string }>(),
     topic = topicOf(id),
@@ -30,6 +31,9 @@ export default function Lesson() {
     ),
     x = topic.items[i],
     say = useVoice(x.id);
+  useEffect(() => {
+    void say(x, lang);
+  }, [id, lang, say, x]);
   function move(index: number) {
     router.setParams({ id: topic.items[index].id });
   }

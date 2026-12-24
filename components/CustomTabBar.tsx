@@ -6,7 +6,8 @@ import {
   LibraryBig,
   Trophy,
 } from "lucide-react-native";
-import { Pressable, StyleSheet, View } from "react-native";
+import { useEffect, useRef } from "react";
+import { Animated as NativeAnimated, Pressable, StyleSheet, View } from "react-native";
 import Animated, { ZoomIn } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { c } from "@/constants/theme";
@@ -24,6 +25,34 @@ const tabs = [
 export function CustomTabBar({ state, navigation }: BottomTabBarProps) {
   const inset = useSafeAreaInsets(),
     lang = usePrefs((x) => x.lang);
+  const iconMotion = useRef(
+    tabs.map(() => new NativeAnimated.Value(1)),
+  ).current;
+
+  useEffect(() => {
+    iconMotion.forEach((motion, index) => {
+      if (index !== state.index) {
+        motion.setValue(1);
+        return;
+      }
+      motion.setValue(0.72);
+      NativeAnimated.sequence([
+        NativeAnimated.spring(motion, {
+          toValue: 1.22,
+          friction: 3,
+          tension: 180,
+          useNativeDriver: true,
+        }),
+        NativeAnimated.spring(motion, {
+          toValue: 1,
+          friction: 4,
+          tension: 150,
+          useNativeDriver: true,
+        }),
+      ]).start();
+    });
+  }, [iconMotion, state.index]);
+
   return (
     <View style={styles.outer}>
       <View
@@ -57,11 +86,15 @@ export function CustomTabBar({ state, navigation }: BottomTabBarProps) {
                 entering={active ? ZoomIn.duration(200) : undefined}
                 style={styles.iconWrap}
               >
-                <Icon
-                  size={24}
-                  color={accent}
-                  strokeWidth={active ? 2.4 : 2}
-                />
+                <NativeAnimated.View
+                  style={{ transform: [{ scale: iconMotion[i] }] }}
+                >
+                  <Icon
+                    size={24}
+                    color={accent}
+                    strokeWidth={active ? 2.4 : 2}
+                  />
+                </NativeAnimated.View>
               </Animated.View>
               <T bold center size={12.5} color={color}>
                 {lang === "en" ? en : hi}
