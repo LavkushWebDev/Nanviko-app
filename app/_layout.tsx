@@ -8,6 +8,7 @@ import { SplashScreen } from "@/components/SplashScreen";
 import { loadPrefs, usePrefs } from "@/store/preferences";
 import { T } from "@/components/ui";
 import { Lang } from "@/types";
+import { AppUpdatePrompt } from "@/components/AppUpdatePrompt";
 export default function Layout() {
   const [fonts, error] = useFonts({
     Fredoka: require("@expo-google-fonts/fredoka/600SemiBold/Fredoka_600SemiBold.ttf"),
@@ -75,6 +76,7 @@ export default function Layout() {
           </Stack.Protected>
         </Stack>
       </VoiceGuidanceProvider>
+      <AppUpdatePrompt />
     </>
   );
 }
