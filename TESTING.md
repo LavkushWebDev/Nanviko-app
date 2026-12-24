@@ -2,6 +2,9 @@
 
 ## Automated checks
 
+- [x] In isolated Chrome sessions, opened all 261 lessons via the topic grid and Next, checked both labels on every card and completed one lesson per topic. Progress showed 16 completed lessons. Finished a five-question round in each of the 16 topics, plus the daily quiz. This exercises the flow rather than every randomized question.
+- [x] Completed all ten games including memory pairs and drawing with Undo. Finished all three stories and checked reward replay and progress. Walked through first launch, age selection, incorrect and correct parent answers, settings, reset cancellation, switching to Hindi and reloading. These are web preview results.
+
 - [x] Reproduced the web reward failure by blocking `/rive.wasm` on `/lesson?id=animals2`. With the inline Sunny SVG, Chrome showed the star beside Navi on the Tiger and next lesson rewards without a WASM request or console error.
 
 - [x] Expo Doctor completed all 20 checks for the Navi upgrade.
@@ -21,7 +24,9 @@
 - [x] Expo dependency compatibility and Android autolinking exclusion for AdMob
 
 - [x] Android Expo export with Hermes and bundled assets
-- [x] All 522 MP3 files decoded with non-silent audio. Pronunciation requires human review.
+- [x] The Navi preview APK passed ZIP integrity checks. Its binary manifest identifies `com.nanviko.learning` and requests INTERNET, ACCESS_NETWORK_STATE and the app's DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION. No microphone or advertising ID permission was present. All 522 MP3 files matched the source hashes. This is an archive inspection, not an Android runtime test.
+- [x] Chrome decoded all 522 MP3 files and measured non-silent audio. This does not verify pronunciation.
+- [x] With bundled audio enabled in two fresh Chrome sessions, played A–Z in English first and Hindi first. For each card, tapped the active language during playback and the other language after completion. The browser reported exactly 104 starts and 104 completions in the expected order with no duplicate starts or playback errors.
 
 ## Manual release checks
 
