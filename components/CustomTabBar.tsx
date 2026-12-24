@@ -7,8 +7,13 @@ import {
   Trophy,
 } from "lucide-react-native";
 import { useEffect, useRef } from "react";
-import { Animated as NativeAnimated, Pressable, StyleSheet, View } from "react-native";
-import Animated, { ZoomIn } from "react-native-reanimated";
+import {
+  Animated as NativeAnimated,
+  Pressable,
+  StyleSheet,
+  View,
+} from "react-native";
+import Animated, { ZoomIn, useReducedMotion } from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { c } from "@/constants/theme";
 import { T } from "./ui";
@@ -23,6 +28,7 @@ const tabs = [
 ] as const;
 
 export function CustomTabBar({ state, navigation }: BottomTabBarProps) {
+  const reduced = useReducedMotion();
   const inset = useSafeAreaInsets(),
     lang = usePrefs((x) => x.lang);
   const iconMotion = useRef(
@@ -31,7 +37,7 @@ export function CustomTabBar({ state, navigation }: BottomTabBarProps) {
 
   useEffect(() => {
     iconMotion.forEach((motion, index) => {
-      if (index !== state.index) {
+      if (reduced || index !== state.index) {
         motion.setValue(1);
         return;
       }
@@ -51,7 +57,8 @@ export function CustomTabBar({ state, navigation }: BottomTabBarProps) {
         }),
       ]).start();
     });
-  }, [iconMotion, state.index]);
+    return () => iconMotion.forEach((v) => v.stopAnimation());
+  }, [iconMotion, state.index, reduced]);
 
   return (
     <View style={styles.outer}>
@@ -83,7 +90,7 @@ export function CustomTabBar({ state, navigation }: BottomTabBarProps) {
             >
               <Animated.View
                 key={String(active)}
-                entering={active ? ZoomIn.duration(200) : undefined}
+                entering={active && !reduced ? ZoomIn.duration(200) : undefined}
                 style={styles.iconWrap}
               >
                 <NativeAnimated.View

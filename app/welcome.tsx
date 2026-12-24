@@ -30,7 +30,7 @@ export default function Welcome() {
       </T>
       <ProgressBar value={step / 3} />
       <MascotCard
-        title={t("Hi, I’m Niko!", "मैं निको हूँ!")}
+        title={t("Hi, I’m Navi!", "मैं नावी हूँ!")}
         subtitle={t("Little Minds, Big Dreams", "नन्हे मन, बड़े सपने")}
       />
       {step === 3 ? (

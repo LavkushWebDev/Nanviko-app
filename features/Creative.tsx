@@ -1,3 +1,8 @@
+import { usePrefs } from "@/store/preferences";
+import { messages } from "@/constants/voiceMessages";
+import { useVoiceGuidance } from "@/hooks/useVoiceGuidance";
+import { AnimatedMascot } from "@/components/mascot/AnimatedMascot";
+import { MascotSpeechBubble } from "@/components/mascot/MascotSpeechBubble";
 import { Picture } from "@/components/Picture";
 import { memo, useRef, useEffect, useState } from "react";
 import { View, GestureResponderEvent, ScrollView } from "react-native";
@@ -43,14 +48,19 @@ export function Creative({
     [color, pick] = useState(c.purple),
     [drawing, drag] = useState(false),
     t = useText();
+  const lang = usePrefs((s) => s.lang);
+  const intro = (memory ? messages.memory : messages.paint)[lang];
+  const say = useVoiceGuidance(result ? messages.finish[lang] : intro);
   async function win() {
     const n = await record(memory ? "game4" : "game9", "game");
-    finish(n < 0 ? t("Try again", "फिर कोशिश करें") : "+" + n + " ⭐");
+    if (n >= 0) finish("+" + n + " ⭐");
   }
   useEffect(() => {
     if (open.length !== 2) return;
     const [a, b] = open;
     const timer = setTimeout(() => {
+      if (matched.length !== 4 || cards[a] !== cards[b])
+        say((cards[a] === cards[b] ? messages.correct : messages.retry)[lang]);
       if (cards[a] === cards[b]) {
         match([...matched, a, b]);
         if (matched.length === 4) void win();
@@ -90,14 +100,15 @@ export function Creative({
     <SafeAreaView style={s.fill}>
       <ScrollView scrollEnabled={!drawing} contentContainerStyle={s.body}>
         <ScreenHeader title={title} />
+        <View style={s.row}>
+          <AnimatedMascot
+            size={85}
+            expression={open.length ? "thinking" : "encouraging"}
+          />
+          <MascotSpeechBubble text={intro} replay={() => say(intro)} />
+        </View>
         {memory ? (
           <>
-            <T>
-              {t(
-                "Turn over two cards. Find all pairs!",
-                "दो पत्ते खोलें और जोड़े खोजें।",
-              )}
-            </T>
             <Grid>
               {cards.map((x, i) => (
                 <AppButton

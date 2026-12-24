@@ -1,4 +1,4 @@
-import { Niko } from "@/components/Niko";
+import {AnimatedMascot} from "@/components/mascot/AnimatedMascot";
 import { Picture } from "@/components/Picture";
 import { GradientFill, HomeBackdrop } from "@/components/GlossySurface";
 import React, { ReactNode } from "react";
@@ -424,7 +424,7 @@ export function MascotCard({
         </T>
       </View>
       <View style={{ zIndex: 2 }}>
-        <Niko size={142} />
+        <AnimatedMascot expression="waving" size={142} />
       </View>
     </Animated.View>
   );

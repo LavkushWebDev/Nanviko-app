@@ -9,7 +9,7 @@
       "android",
       "web"
     ],
-    "icon": "./assets/icon.png",
+    "icon": "./assets/mascot/navi-icon.png",
     "userInterfaceStyle": "light",
     "android": {
       "package": "com.nanviko.learning",
@@ -54,7 +54,7 @@
         "expo-splash-screen",
         {
           "backgroundColor": "#CBEBFC",
-          "image": "./assets/icon.png",
+          "image": "./assets/mascot/navi-icon.png",
           "imageWidth": 124
         }
       ],

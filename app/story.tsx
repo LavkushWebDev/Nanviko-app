@@ -1,3 +1,7 @@
+import { useVoiceGuidance } from "@/hooks/useVoiceGuidance";
+import { VoiceButton } from "@/components/audio/VoiceButton";
+import { AnimatedMascot } from "@/components/mascot/AnimatedMascot";
+import { View } from "react-native";
 import { Picture } from "@/components/Picture";
 import stories from "@/data/stories.json";
 import {
@@ -20,6 +24,7 @@ export default function Story() {
     t = useText(),
     [i, go] = useState(0),
     page = story.pages[i];
+  const read = useVoiceGuidance(page[lang], { key: story.en + i });
   return (
     <Page>
       <ScreenHeader title={story[lang]} />
@@ -29,6 +34,19 @@ export default function Story() {
         <T center size={24}>
           {page[lang]}
         </T>
+        <View
+          style={{
+            flexDirection: "row",
+            alignItems: "center",
+            justifyContent: "center",
+          }}
+        >
+          <AnimatedMascot
+            size={84}
+            expression={i === 2 ? "sleeping" : "idle"}
+          />
+          <VoiceButton label={page[lang]} onPress={() => read(page[lang])} />
+        </View>
       </Box>
       <AppButton
         label={i === 2 ? t("The end ⭐", "समाप्त ⭐") : t("Next", "आगे")}

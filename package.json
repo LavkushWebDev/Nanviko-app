@@ -45,7 +45,7 @@
     "start": "expo start",
     "android": "expo run:android",
     "check": "tsc --noEmit",
-    "test": "node scripts/test.cjs && node scripts/storage.cjs && node scripts/screens.cjs && node scripts/offline.cjs && node scripts/parents.cjs",
+    "test": "node scripts/test.cjs && node scripts/storage.cjs && node scripts/screens.cjs && node scripts/offline.cjs && node scripts/parents.cjs && node scripts/voice.cjs",
     "bundle": "expo export --platform android --max-workers 3 --output-dir .expo/preview-export",
     "test:offline": "node scripts/offline.cjs",
     "test:android": "node scripts/android-audit.cjs",

@@ -1,3 +1,4 @@
+import { useReducedMotion } from "react-native-reanimated";
 import { useEffect, useRef, useState } from "react";
 import {
   Animated,
@@ -9,7 +10,7 @@ import {
   View,
 } from "react-native";
 import { Volume2 } from "lucide-react-native";
-import * as Speech from "expo-speech";
+import { Navi } from "@/assets/mascot/Navi";
 import Svg, {
   Circle,
   Defs,
@@ -24,6 +25,7 @@ import Svg, {
 } from "react-native-svg";
 import { AppButton, T } from "@/components/ui";
 import { Lang } from "@/types";
+import { guide, stopVoice } from "@/services/voice";
 
 const RAINBOW_BANDS = [
   {
@@ -176,6 +178,7 @@ function AnimatedRainbow({
   height: number;
   onComplete?: () => void;
 }) {
+  const reduce = useReducedMotion();
   const [elapsed, setElapsed] = useState(0);
   const completedRef = useRef(false);
 
@@ -186,6 +189,11 @@ function AnimatedRainbow({
   const COMPLETE_MS = TOTAL_DRAW_MS + HOLD_MS;
 
   useEffect(() => {
+    if (reduce) {
+      setElapsed(COMPLETE_MS);
+      onComplete?.();
+      return;
+    }
     let rafId = 0;
     const startTime = Date.now();
 
@@ -205,7 +213,7 @@ function AnimatedRainbow({
 
     rafId = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(rafId);
-  }, [COMPLETE_MS, onComplete]);
+  }, [COMPLETE_MS, onComplete, reduce]);
 
   return (
     <Svg
@@ -298,15 +306,31 @@ export function SplashScreen({
     hi: new Animated.Value(1),
   }).current;
 
+  const owner = useRef(Symbol("splash")).current;
+  const languageTimer = useRef<ReturnType<typeof setTimeout> | undefined>(
+    undefined,
+  );
+  useEffect(
+    () => () => {
+      clearTimeout(languageTimer.current);
+      stopVoice(owner);
+    },
+    [owner],
+  );
+  const reduced = useReducedMotion();
   const chooseLanguage = (lang: Lang) => {
     if (choosingLanguage) return;
     setChoosingLanguage(lang);
     if (soundEnabled) {
-      Speech.stop();
-      Speech.speak(lang === "en" ? "English" : "हिन्दी", {
-        language: lang === "en" ? "en-IN" : "hi-IN",
-        rate: 0.88,
-      });
+      const label = lang === "en" ? "English" : "हिन्दी";
+      void guide(owner, { text: label, lang });
+    }
+    if (reduced) {
+      languageTimer.current = setTimeout(
+        () => onLanguageSelect(lang),
+        soundEnabled ? 1400 : 0,
+      );
+      return;
     }
     Animated.sequence([
       Animated.spring(languageScales[lang], {
@@ -327,6 +351,7 @@ export function SplashScreen({
   };
 
   useEffect(() => {
+    if (reduced) return;
     const makeYoyo = (
       val: Animated.Value,
       duration: number,
@@ -390,6 +415,7 @@ export function SplashScreen({
       loops.forEach((loop) => loop.stop());
     };
   }, [
+    reduced,
     floatAnim,
     rainbowAnim,
     upperCloudAnim,
@@ -529,13 +555,7 @@ export function SplashScreen({
       <SkyBackdrop id="outerSkyGrad" />
 
       {/* Mobile app portrait stage (full screen on phones, centered on desktop) */}
-      <View
-        style={[
-          styles.stage,
-          layerSize,
-          isWide && styles.stageFrame,
-        ]}
-      >
+      <View style={[styles.stage, layerSize, isWide && styles.stageFrame]}>
         {/* Seamless stage sky gradient */}
         <SkyBackdrop id="innerSkyGrad" />
 
@@ -606,10 +626,7 @@ export function SplashScreen({
             styles.layer,
             layerSize,
             {
-              transform: [
-                { translateX: midCloudX },
-                { translateY: midCloudY },
-              ],
+              transform: [{ translateX: midCloudX }, { translateY: midCloudY }],
             },
           ]}
         >
@@ -959,208 +976,7 @@ export function SplashScreen({
               },
             ]}
           >
-            <Svg width={iconSize} height={iconSize} viewBox="0 0 240 240">
-              <Defs>
-                <LinearGradient id="iconBg" x1="0" y1="0" x2="0.15" y2="1">
-                  <Stop offset="0%" stopColor="#925FF0" />
-                  <Stop offset="55%" stopColor="#7243CD" />
-                  <Stop offset="100%" stopColor="#5D33B4" />
-                </LinearGradient>
-                <LinearGradient id="iconGloss" x1="0" y1="0" x2="0" y2="1">
-                  <Stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.34" />
-                  <Stop offset="100%" stopColor="#FFFFFF" stopOpacity="0" />
-                </LinearGradient>
-                <RadialGradient id="headShade" cx="48%" cy="38%" r="65%">
-                  <Stop offset="0%" stopColor="#FFFDF7" />
-                  <Stop offset="78%" stopColor="#FCF4E6" />
-                  <Stop offset="100%" stopColor="#F0E1CC" />
-                </RadialGradient>
-                <LinearGradient id="earPink" x1="0" y1="0" x2="0" y2="1">
-                  <Stop offset="0%" stopColor="#FFD2D2" />
-                  <Stop offset="100%" stopColor="#F9A8AE" />
-                </LinearGradient>
-                <LinearGradient id="foreheadStar" x1="0" y1="0" x2="0" y2="1">
-                  <Stop offset="0%" stopColor="#FFEA82" />
-                  <Stop offset="100%" stopColor="#FDBB3B" />
-                </LinearGradient>
-              </Defs>
-
-              {/* Outer glossy rounded square */}
-              <Rect
-                x="4"
-                y="4"
-                width="232"
-                height="232"
-                rx="62"
-                fill="url(#iconBg)"
-                stroke="#552CA8"
-                strokeWidth="3"
-              />
-              {/* Top inner specular rim */}
-              <Rect
-                x="9"
-                y="9"
-                width="222"
-                height="222"
-                rx="57"
-                fill="none"
-                stroke="#C8B0FA"
-                strokeWidth="2.5"
-                opacity="0.55"
-              />
-              {/* Glossy arc sheen at top */}
-              <Path
-                d="M 32 58 Q 120 12 208 58 L 208 38 Q 208 16 184 16 L 56 16 Q 32 16 32 38 Z"
-                fill="url(#iconGloss)"
-              />
-
-              {/* 4 small sparkles inside icon */}
-              <G transform="translate(36, 86) scale(0.92)">
-                <Path
-                  d={SPARKLE_PATH}
-                  fill="#FFE16A"
-                  stroke="#E5A232"
-                  strokeWidth="1.2"
-                />
-              </G>
-              <G transform="translate(204, 62) scale(0.95)">
-                <Path
-                  d={SPARKLE_PATH}
-                  fill="#FFE16A"
-                  stroke="#E5A232"
-                  strokeWidth="1.2"
-                />
-              </G>
-              <G transform="translate(66, 186) scale(0.88)">
-                <Path
-                  d={SPARKLE_PATH}
-                  fill="#FFE16A"
-                  stroke="#E5A232"
-                  strokeWidth="1.2"
-                />
-              </G>
-              <G transform="translate(190, 198) scale(0.86)">
-                <Path
-                  d={SPARKLE_PATH}
-                  fill="#FFE16A"
-                  stroke="#E5A232"
-                  strokeWidth="1.2"
-                />
-              </G>
-
-              {/* Niko subtle head shadow */}
-              <Ellipse
-                cx="120"
-                cy="148"
-                rx="69"
-                ry="58"
-                fill="#462291"
-                opacity="0.28"
-              />
-
-              {/* Left Ear */}
-              <Ellipse
-                cx="88"
-                cy="76"
-                rx="26"
-                ry="42"
-                transform="rotate(-8, 88, 76)"
-                fill="url(#headShade)"
-              />
-              <Ellipse
-                cx="89"
-                cy="78"
-                rx="15"
-                ry="28"
-                transform="rotate(-8, 89, 78)"
-                fill="url(#earPink)"
-              />
-
-              {/* Right Ear */}
-              <Ellipse
-                cx="152"
-                cy="76"
-                rx="26"
-                ry="42"
-                transform="rotate(8, 152, 76)"
-                fill="url(#headShade)"
-              />
-              <Ellipse
-                cx="151"
-                cy="78"
-                rx="15"
-                ry="28"
-                transform="rotate(8, 151, 78)"
-                fill="url(#earPink)"
-              />
-
-              {/* Niko Head */}
-              <Ellipse cx="120" cy="142" rx="68" ry="56" fill="url(#headShade)" />
-
-              {/* Forehead Star */}
-              <G transform="translate(120, 88) scale(1.18)">
-                <Path
-                  d={STAR_PATH}
-                  fill="#4C2699"
-                  opacity="0.16"
-                  transform="translate(0, 3)"
-                />
-                <Path
-                  d={STAR_PATH}
-                  fill="url(#foreheadStar)"
-                  stroke="#EA9F30"
-                  strokeWidth="2.4"
-                  strokeLinejoin="round"
-                />
-                <Ellipse
-                  cx="-6"
-                  cy="-8"
-                  rx="5"
-                  ry="2.6"
-                  fill="#FFF8CD"
-                  opacity="0.85"
-                />
-              </G>
-
-              {/* Rosy Cheeks */}
-              <Ellipse
-                cx="78"
-                cy="154"
-                rx="13"
-                ry="7.5"
-                fill="#FF9FA8"
-                opacity="0.82"
-              />
-              <Ellipse
-                cx="162"
-                cy="154"
-                rx="13"
-                ry="7.5"
-                fill="#FF9FA8"
-                opacity="0.82"
-              />
-
-              {/* Left Eye */}
-              <Ellipse cx="96" cy="138" rx="8.5" ry="11.5" fill="#332844" />
-              <Circle cx="98.8" cy="133.5" r="3.4" fill="#FFFFFF" />
-
-              {/* Right Eye */}
-              <Ellipse cx="144" cy="138" rx="8.5" ry="11.5" fill="#332844" />
-              <Circle cx="146.8" cy="133.5" r="3.4" fill="#FFFFFF" />
-
-              {/* Nose */}
-              <Ellipse cx="120" cy="149" rx="5.5" ry="3.8" fill="#B64B6C" />
-
-              {/* Smile */}
-              <Path
-                d="M 106 156 Q 113 165 120 156 Q 127 165 134 156"
-                stroke="#332844"
-                strokeWidth="3.6"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                fill="none"
-              />
-            </Svg>
+            <Navi size={iconSize} mood="waving" />
           </Animated.View>
 
           {/* Outlined "Nanviko" Wordmark */}
@@ -1297,30 +1113,42 @@ export function SplashScreen({
                 Choose a language / भाषा चुनें
               </T>
               <View style={styles.languageRow}>
-                {([
-                  ["en", "English"],
-                  ["hi", "हिन्दी"],
-                ] as const).map(([lang, label]) => (
+                {(
+                  [
+                    ["en", "English"],
+                    ["hi", "हिन्दी"],
+                  ] as const
+                ).map(([lang, label]) => (
                   <Animated.View
                     key={lang}
-                    style={{ flex: 1, transform: [{ scale: languageScales[lang] }] }}
+                    style={{
+                      flex: 1,
+                      transform: [{ scale: languageScales[lang] }],
+                    }}
                   >
                     <Pressable
                       accessibilityRole="button"
                       accessibilityLabel={`${label}. ${soundEnabled ? "Tap to hear" : ""}`}
-                      accessibilityState={{ disabled: Boolean(choosingLanguage) }}
+                      accessibilityState={{
+                        disabled: Boolean(choosingLanguage),
+                      }}
                       disabled={Boolean(choosingLanguage)}
                       onPress={() => chooseLanguage(lang)}
                       style={({ pressed }) => [
                         styles.languageButton,
-                        choosingLanguage === lang && styles.languageButtonSelected,
+                        choosingLanguage === lang &&
+                          styles.languageButtonSelected,
                         pressed && styles.languageButtonPressed,
                       ]}
                     >
-                      <T center bold size={18} color="#4E3C86">{label}</T>
+                      <T center bold size={18} color="#4E3C86">
+                        {label}
+                      </T>
                       <View style={styles.languageHint}>
                         <Volume2 size={14} color="#7759BD" />
-                        <T center size={11} color="#7759BD">Tap to hear</T>
+                        <T center size={11} color="#7759BD">
+                          Tap to hear
+                        </T>
                       </View>
                     </Pressable>
                   </Animated.View>

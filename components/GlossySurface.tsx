@@ -1,3 +1,4 @@
+import { Navi } from "@/assets/mascot/Navi";
 import { Lock, Star } from "lucide-react-native";
 import {
   Platform,
@@ -187,83 +188,16 @@ export function GradientFill({
   );
 }
 
-export function MiniNikoAvatar({ idPrefix = "mini" }: { idPrefix?: string }) {
-  return (
-    <Svg width={40} height={42} viewBox="0 0 80 84">
-      <Defs>
-        <RadialGradient id={`${idPrefix}Head`} cx="50%" cy="40%" r="60%">
-          <Stop offset="0%" stopColor="#FFFDF8" />
-          <Stop offset="100%" stopColor="#F5E6D3" />
-        </RadialGradient>
-        <LinearGradient id={`${idPrefix}Ear`} x1="0" y1="0" x2="0" y2="1">
-          <Stop offset="0%" stopColor="#FFD4D4" />
-          <Stop offset="100%" stopColor="#F8A8AE" />
-        </LinearGradient>
-      </Defs>
-      <Ellipse
-        cx="25"
-        cy="26"
-        rx="11"
-        ry="19"
-        transform="rotate(-12, 25, 26)"
-        fill={`url(#${idPrefix}Head)`}
-        stroke="#DEC8AE"
-        strokeWidth="1.5"
-      />
-      <Ellipse
-        cx="25.5"
-        cy="27"
-        rx="6"
-        ry="12"
-        transform="rotate(-12, 25.5, 27)"
-        fill={`url(#${idPrefix}Ear)`}
-      />
-      <Ellipse
-        cx="55"
-        cy="26"
-        rx="11"
-        ry="19"
-        transform="rotate(12, 55, 26)"
-        fill={`url(#${idPrefix}Head)`}
-        stroke="#DEC8AE"
-        strokeWidth="1.5"
-      />
-      <Ellipse
-        cx="54.5"
-        cy="27"
-        rx="6"
-        ry="12"
-        transform="rotate(12, 54.5, 27)"
-        fill={`url(#${idPrefix}Ear)`}
-      />
-      <Ellipse
-        cx="40"
-        cy="54"
-        rx="28"
-        ry="24"
-        fill={`url(#${idPrefix}Head)`}
-        stroke="#DEC8AE"
-        strokeWidth="1.5"
-      />
-      <Ellipse cx="22" cy="60" rx="6" ry="3.5" fill="#FFA4AD" opacity={0.85} />
-      <Ellipse cx="58" cy="60" rx="6" ry="3.5" fill="#FFA4AD" opacity={0.85} />
-      <Ellipse cx="30" cy="52" rx="3.8" ry="4.8" fill="#322642" />
-      <Circle cx="31.2" cy="50.2" r="1.4" fill="#FFFFFF" />
-      <Ellipse cx="50" cy="52" rx="3.8" ry="4.8" fill="#322642" />
-      <Circle cx="51.2" cy="50.2" r="1.4" fill="#FFFFFF" />
-      <Ellipse cx="40" cy="57" rx="2.5" ry="1.8" fill="#B24A6A" />
-      <Path
-        d="M34 61 Q37 65 40 61 Q43 65 46 61"
-        stroke="#322642"
-        strokeWidth="2"
-        strokeLinecap="round"
-        fill="none"
-      />
-    </Svg>
-  );
+export function NaviAvatar() {
+  return <Navi size={40} mood="idle" />;
 }
-
-export function StarPill({ stars, id = "starPill" }: { stars: number; id?: string }) {
+export function StarPill({
+  stars,
+  id = "starPill",
+}: {
+  stars: number;
+  id?: string;
+}) {
   return (
     <View
       accessible
@@ -323,8 +257,8 @@ const gStyles = StyleSheet.create({
     elevation: 4,
   },
   lockBtn: {
-    width: 46,
-    height: 44,
+    width: 48,
+    height: 48,
     borderRadius: 16,
     alignItems: "center",
     justifyContent: "center",

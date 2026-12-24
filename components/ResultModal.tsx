@@ -1,5 +1,5 @@
 import { Confetti } from "@/components/Confetti";
-import { Niko } from "@/components/Niko";
+import { AnimatedMascot } from "@/components/mascot/AnimatedMascot";
 import { RewardStar } from "@/components/RewardStar";
 import { Modal, View, useWindowDimensions } from "react-native";
 import { router } from "expo-router";
@@ -33,7 +33,7 @@ export function ResultModal({
         <Box bg={c.paper}>
           {result ? (
             <View style={{ flexDirection: "row", justifyContent: "center" }}>
-              <Niko mood="cheer" size={size} />
+              <AnimatedMascot expression="celebrating" size={size} />
               <RewardStar size={size} />
             </View>
           ) : null}

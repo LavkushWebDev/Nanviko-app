@@ -2,6 +2,15 @@
 
 ## Automated checks
 
+- [x] Reproduced the web reward failure by blocking `/rive.wasm` on `/lesson?id=animals2`. With the inline Sunny SVG, Chrome showed the star beside Navi on the Tiger and next lesson rewards without a WASM request or console error.
+
+- [x] Expo Doctor completed all 20 checks for the Navi upgrade.
+- [x] `npm.cmd test` includes `scripts/voice.cjs`. Mocked speech and audio events check duplicate suppression, callback cleanup, language switching, the session greeting, missing voices, failed speech, mute and delayed voice lookups.
+- [x] Chrome web preview at 320 and 390 pixels recorded the media play sequence A for Apple, सेब, B for Ball after pressing English during autoplay, then Hindi and Next. The repeated English tap did not restart the word.
+- [x] Reviewed the rendered English and Hindi home, lesson and first star screens in Chrome. These browser checks do not exercise Android speech services.
+- [x] With a simulated browser speech engine in English and Hindi, the first home visit requested one greeting, switching tabs stopped it, returning did not repeat it, and tapping the bubble replayed it. Mute suppressed prompts. A separate quiz run covered an incorrect answer, retry, correct feedback and Next.
+- [x] Listened to the final 26 English and 19 replacement Hindi ABC clips. Seven Hindi words keep their earlier fallback. Review those on a phone with Hindi speech installed and again without it.
+
 - [x] TypeScript strict compilation with npm run check
 - [x] npm test exercises content references, answer uniqueness, audio file presence, generated questions in both languages at ages 3 and 8, and story structure.
 - [x] SQLite tests use the schema and insert SQL from services/db.ts against an in-memory Node SQLite database. They cover zero scores, retries, earned stars and reset.
@@ -17,6 +26,11 @@
 ## Manual release checks
 
 Use a preview APK. Record Android version, device, orientation, text scale and any failed step. These items require a running Android build.
+
+- [ ] In each language, check the greeting once per session and replay from the bubble. Navigate away during playback, background the app and change language while browsing. Check that old speech stops.
+- [ ] Run D through I with rapid Next, Previous and replay taps. Verify E for Elephant, G for Grapes, हाथी, अंगूर and घर. Compare the phone voice with the bundled clips.
+- [ ] Turn on TalkBack and confirm manual replay works without automatic narration. Under reduced motion check that Navi and reward art remain visible. Confirm mouth movement stops when a clip ends or is interrupted.
+- [ ] Try a wrong answer, retry the same question and complete the round. Check that each question contributes at most one point and a completed activity cannot earn the same reward twice.
 
 - [ ] Install on a small phone and a tablet. Check safe areas, large text, dark system theme, emoji coverage, long Hindi labels, scrolling and rotation.
 - [ ] Start offline with cleared data. Complete onboarding in both languages, use hardware Back, relaunch and check saved choices.

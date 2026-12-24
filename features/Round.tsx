@@ -1,3 +1,7 @@
+import { usePrefs } from "@/store/preferences";
+import { messages } from "@/constants/voiceMessages";
+import { useVoiceGuidance } from "@/hooks/useVoiceGuidance";
+import { VoiceButton } from "@/components/audio/VoiceButton";
 import { Confetti } from "@/components/Confetti";
 import { Prompt, Choices } from "./GamePictures";
 import { RewardStar } from "@/components/RewardStar";
@@ -35,6 +39,19 @@ export function Round({
     t = useText();
   const q = qs[index],
     correct = chosen === q.answer;
+  const lang = usePrefs((s) => s.lang);
+  const instruction =
+    (index === 0 ? messages.quiz[lang] + " " : "") +
+    q.prompt
+      .replace(" • ", ", ")
+      .replace(" − ", t(" minus ", " घटा "))
+      .replace(" + ", t(" plus ", " जोड़ "));
+  const narration = result
+    ? messages.finish[lang]
+    : chosen
+      ? (correct ? messages.correct : messages.retry)[lang]
+      : instruction;
+  const say = useVoiceGuidance(narration, { key: code + index });
   function restart() {
     set(generate());
     go(0);
@@ -75,6 +92,18 @@ export function Round({
           key={"prompt" + index + q.prompt + q.art}
           q={q}
         />
+        <View
+          style={{
+            flexDirection: "row",
+            alignItems: "center",
+            justifyContent: "space-between",
+          }}
+        >
+          <View style={{ flex: 1 }}>
+            <T bold>{messages.quiz[lang]}</T>
+          </View>
+          <VoiceButton label={q.prompt} onPress={() => say(instruction)} />
+        </View>
         <Choices
           key={"choice" + index + q.options.join()}
           q={q}
@@ -101,15 +130,20 @@ export function Round({
                       color={correct ? "#087858" : c.purple}
                       size={21}
                     >
-                      {correct
-                        ? t("Wonderful!", "शाबाश!")
-                        : t("Look for the green tick", "हरे निशान वाला जवाब देखें")}
+                      {correct ? messages.correct[lang] : messages.retry[lang]}
                     </T>
                   </View>
                 </Pop>
               </View>
             </View>
-            <View style={{ flex: 1 }}>
+            <View style={{ flex: 1, gap: 8 }}>
+              {!correct && (
+                <AppButton
+                  bg={c.lilac}
+                  label={t("Try again", "फिर कोशिश करें")}
+                  onPress={() => choose("")}
+                />
+              )}
               <AppButton
                 disabled={busy}
                 label={t("Next →", "आगे →")}

@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import { router } from "expo-router";
+import { router, useIsFocused } from "expo-router";
 import {
   Animated,
   Easing,
@@ -10,7 +10,10 @@ import {
   View,
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import RAnimated, { FadeInDown } from "react-native-reanimated";
+import RAnimated, {
+  FadeInDown,
+  useReducedMotion,
+} from "react-native-reanimated";
 import Svg, { Path } from "react-native-svg";
 import stories from "@/data/stories.json";
 import { T } from "@/components/ui";
@@ -19,7 +22,7 @@ import {
   GradientFill,
   HomeBackdrop,
   LockButton,
-  MiniNikoAvatar,
+  NaviAvatar,
   SPARKLE_SHAPE,
   StarPill,
   TOPIC_THEMES,
@@ -32,11 +35,14 @@ export default function Stories() {
     lang = usePrefs((x) => x.lang),
     stars = useProgress((s) => s.stars);
 
+  const reduced = useReducedMotion();
+  const focused = useIsFocused();
   const isNative = Platform.OS !== "web";
   const sparkleAnim = useRef(new Animated.Value(0)).current;
   const floatAnims = useRef(stories.map(() => new Animated.Value(0))).current;
 
   useEffect(() => {
+    if (!focused || reduced) return;
     const makeYoyo = (val: Animated.Value, duration: number, delay = 0) =>
       Animated.loop(
         Animated.sequence([
@@ -54,19 +60,18 @@ export default function Stories() {
             useNativeDriver: isNative,
           }),
         ]),
+        { iterations: 3 },
       );
 
     const loops = [
       makeYoyo(sparkleAnim, 1000),
-      ...floatAnims.map((anim, i) =>
-        makeYoyo(anim, 1600 + i * 200, i * 260),
-      ),
+      ...floatAnims.map((anim, i) => makeYoyo(anim, 1600 + i * 200, i * 260)),
     ];
     loops.forEach((l) => l.start());
     return () => {
       loops.forEach((l) => l.stop());
     };
-  }, [sparkleAnim, floatAnims, isNative]);
+  }, [sparkleAnim, floatAnims, isNative, focused, reduced]);
 
   const sparkleScale = sparkleAnim.interpolate({
     inputRange: [0, 1],
@@ -88,7 +93,7 @@ export default function Stories() {
         {/* Header */}
         <View style={styles.header}>
           <View style={styles.titleRow}>
-            <MiniNikoAvatar idPrefix="storiesMini" />
+            <NaviAvatar />
             <T bold size={24} color="#4A2E87">
               {t("Story time", "कहानी का समय")}
             </T>
@@ -189,7 +194,7 @@ export default function Stories() {
 const styles = StyleSheet.create({
   safe: {
     flex: 1,
-    backgroundColor: "#FFF6E8",
+    backgroundColor: "#FFFCF7",
   },
   scroll: {
     width: "100%",

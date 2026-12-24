@@ -19,6 +19,8 @@ for lang in ['en','hi']:
   for x in topic['items']:
    buf.clear()
    name=x['id']+lang
+   lines.append(name+":require('../assets/audio/"+name+".mp3'),")
+   if topic['id']=='abc': continue # Preserve reviewed ABC clips.
    word=x[lang].replace('•',',').encode()
    assert lib.espeak_Synth(word,len(word)+1,0,1,0,1,None,None)==0
    pcm=b''.join(buf)
@@ -28,6 +30,5 @@ for lang in ['en','hi']:
    enc.set_in_sample_rate(rate)
    enc.set_channels(1)
    Path('assets/audio/'+name+'.mp3').write_bytes(enc.encode(pcm)+enc.flush())
-   lines.append(name+":require('../assets/audio/"+name+".mp3'),")
 Path('data/clips.ts').write_text('\n'.join(lines+['}']))
 print(len(lines)-1)

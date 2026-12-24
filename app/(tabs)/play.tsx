@@ -1,5 +1,8 @@
+import { useVoiceGuidance } from "@/hooks/useVoiceGuidance";
+import { VoiceButton } from "@/components/audio/VoiceButton";
+import { messages } from "@/constants/voiceMessages";
 import { useEffect, useRef } from "react";
-import { router } from "expo-router";
+import { router, useIsFocused } from "expo-router";
 import {
   Animated,
   Easing,
@@ -10,7 +13,10 @@ import {
   View,
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import RAnimated, { FadeInDown } from "react-native-reanimated";
+import RAnimated, {
+  FadeInDown,
+  useReducedMotion,
+} from "react-native-reanimated";
 import Svg, { Path } from "react-native-svg";
 import games from "@/data/games.json";
 import { T } from "@/components/ui";
@@ -19,7 +25,7 @@ import {
   GradientFill,
   HomeBackdrop,
   LockButton,
-  MiniNikoAvatar,
+  NaviAvatar,
   SPARKLE_SHAPE,
   StarPill,
   TOPIC_THEMES,
@@ -32,11 +38,16 @@ export default function Play() {
     lang = usePrefs((x) => x.lang),
     stars = useProgress((s) => s.stars);
 
+  const guideText = messages.games[lang],
+    say = useVoiceGuidance(guideText, { once: "play" });
+  const reduced = useReducedMotion();
+  const focused = useIsFocused();
   const isNative = Platform.OS !== "web";
   const sparkleAnim = useRef(new Animated.Value(0)).current;
   const floatAnims = useRef(games.map(() => new Animated.Value(0))).current;
 
   useEffect(() => {
+    if (!focused || reduced) return;
     const makeYoyo = (val: Animated.Value, duration: number, delay = 0) =>
       Animated.loop(
         Animated.sequence([
@@ -54,6 +65,7 @@ export default function Play() {
             useNativeDriver: isNative,
           }),
         ]),
+        { iterations: 3 },
       );
 
     const loops = [
@@ -66,7 +78,7 @@ export default function Play() {
     return () => {
       loops.forEach((l) => l.stop());
     };
-  }, [sparkleAnim, floatAnims, isNative]);
+  }, [sparkleAnim, floatAnims, isNative, focused, reduced]);
 
   const sparkleScale = sparkleAnim.interpolate({
     inputRange: [0, 1],
@@ -88,7 +100,7 @@ export default function Play() {
         {/* Header */}
         <View style={styles.header}>
           <View style={styles.titleRow}>
-            <MiniNikoAvatar idPrefix="playMini" />
+            <NaviAvatar />
             <T bold size={26} color="#4A2E87">
               {t("Play", "खेलें")}
             </T>
@@ -110,6 +122,12 @@ export default function Play() {
               id="playLockGrad"
             />
           </View>
+        </View>
+        <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
+          <View style={{ flex: 1 }}>
+            <T bold>{guideText}</T>
+          </View>
+          <VoiceButton label={guideText} onPress={() => say(guideText)} />
         </View>
 
         {/* 2-Column Glossy Pastel Game Grid */}
@@ -190,7 +208,7 @@ export default function Play() {
 const styles = StyleSheet.create({
   safe: {
     flex: 1,
-    backgroundColor: "#FFF6E8",
+    backgroundColor: "#FFFCF7",
   },
   scroll: {
     width: "100%",

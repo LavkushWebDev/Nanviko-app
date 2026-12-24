@@ -1,5 +1,8 @@
+import { useVoiceGuidance } from "@/hooks/useVoiceGuidance";
+import { VoiceButton } from "@/components/audio/VoiceButton";
+import { messages } from "@/constants/voiceMessages";
 import { useEffect, useRef, useState } from "react";
-import { router } from "expo-router";
+import { router, useIsFocused } from "expo-router";
 import {
   Animated,
   Easing,
@@ -16,7 +19,7 @@ import RAnimated, {
   useReducedMotion,
 } from "react-native-reanimated";
 import Svg, { Path } from "react-native-svg";
-import { Niko } from "@/components/Niko";
+import { AnimatedMascot } from "@/components/mascot/AnimatedMascot";
 import { Confetti } from "@/components/Confetti";
 import { RewardStar } from "@/components/RewardStar";
 import { T } from "@/components/ui";
@@ -24,7 +27,7 @@ import {
   GradientFill,
   HomeBackdrop,
   LockButton,
-  MiniNikoAvatar,
+  NaviAvatar,
   SPARKLE_SHAPE,
   StarPill,
   TOPIC_THEMES,
@@ -51,10 +54,22 @@ export default function Rewards() {
   const stars = useProgress((s) => s.stars),
     t = useText();
 
+  const milestone = BADGES.filter((b) => stars >= b.n).at(-1);
+  const guideText = milestone
+      ? t(
+          `You earned the ${milestone.en} badge!`,
+          `तुम्हें ${milestone.hi} बैज मिला!`,
+        )
+      : t(messages.rewards.en, messages.rewards.hi),
+    say = useVoiceGuidance(guideText, {
+      once: "rewards" + (milestone?.n ?? 0),
+    });
+  const focused = useIsFocused();
   const isNative = Platform.OS !== "web";
   const sparkleAnim = useRef(new Animated.Value(0)).current;
 
   useEffect(() => {
+    if (!focused || reduced) return;
     const loop = Animated.loop(
       Animated.sequence([
         Animated.timing(sparkleAnim, {
@@ -70,10 +85,11 @@ export default function Rewards() {
           useNativeDriver: isNative,
         }),
       ]),
+      { iterations: 4 },
     );
     loop.start();
     return () => loop.stop();
-  }, [sparkleAnim, isNative]);
+  }, [sparkleAnim, isNative, focused, reduced]);
 
   const sparkleScale = sparkleAnim.interpolate({
     inputRange: [0, 1],
@@ -95,7 +111,7 @@ export default function Rewards() {
         {/* Header */}
         <View style={styles.header}>
           <View style={styles.titleRow}>
-            <MiniNikoAvatar idPrefix="rewardsMini" />
+            <NaviAvatar />
             <T bold size={25} color="#4A2E87">
               {t("My rewards", "मेरे इनाम")}
             </T>
@@ -118,9 +134,15 @@ export default function Rewards() {
             />
           </View>
         </View>
+        <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
+          <View style={{ flex: 1 }}>
+            <T bold>{guideText}</T>
+          </View>
+          <VoiceButton label={guideText} onPress={() => say(guideText)} />
+        </View>
 
-        {/* Hero Interactive Rive Niko + RewardStar Card */}
-        {!reduced && (
+        {/* Hero Interactive Navi + RewardStar Card */}
+        {
           <RAnimated.View entering={FadeInDown.duration(360)}>
             <Pressable
               accessibilityRole="button"
@@ -128,7 +150,10 @@ export default function Rewards() {
                 "Replay star animation",
                 "तारे का ऐनिमेशन फिर चलाएँ",
               )}
-              onPress={() => replay((n) => n + 1)}
+              onPress={() => {
+                replay((n) => n + 1);
+                say(guideText);
+              }}
               style={({ pressed }) => [
                 styles.heroCard,
                 pressed && styles.pressed,
@@ -163,7 +188,7 @@ export default function Rewards() {
               </Svg>
 
               <View key={play} style={styles.riveRow}>
-                <Niko size={size} mood="cheer" />
+                <AnimatedMascot size={size} expression="jumping" />
                 <RewardStar size={size} />
               </View>
               <Confetti key={"paper" + play} />
@@ -186,7 +211,7 @@ export default function Rewards() {
               </View>
             </Pressable>
           </RAnimated.View>
-        )}
+        }
 
         {/* Glossy Pastel Milestone Badges */}
         <View style={styles.list}>
@@ -215,8 +240,8 @@ export default function Rewards() {
                 <View style={styles.cardGloss} pointerEvents="none" />
                 <View style={styles.badgeTop}>
                   <T bold size={21} color="#362A4C">
-                    {unlocked ? badge.icon : "🔒"}{" "}
-                    {t(badge.en, badge.hi)} · {badge.n} ⭐
+                    {unlocked ? badge.icon : "🔒"} {t(badge.en, badge.hi)} ·{" "}
+                    {badge.n} ⭐
                   </T>
                 </View>
                 <View style={styles.track}>
@@ -264,7 +289,7 @@ export default function Rewards() {
 const styles = StyleSheet.create({
   safe: {
     flex: 1,
-    backgroundColor: "#FFF6E8",
+    backgroundColor: "#FFFCF7",
   },
   scroll: {
     width: "100%",

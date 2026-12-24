@@ -1,3 +1,4 @@
+import { VoiceGuidanceProvider } from "@/components/audio/VoiceGuidanceProvider";
 import { boot } from "@/store/progress";
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
@@ -29,7 +30,8 @@ export default function Layout() {
       .catch(() => fail(true));
   }
   useEffect(init, []);
-  const showLanguagePicker = ready && animDone && !done && !splashLanguageChosen;
+  const showLanguagePicker =
+    ready && animDone && !done && !splashLanguageChosen;
   if (!ready || !animDone || (!fonts && !error) || showLanguagePicker)
     return (
       <>
@@ -52,25 +54,27 @@ export default function Layout() {
     <>
       <StatusBar style="dark" />
       {storage && <T>Could not save settings / सेटिंग सहेजी नहीं गई</T>}
-      <Stack screenOptions={{ headerShown: false }}>
-        <Stack.Protected guard={!done}>
-          <Stack.Screen name="welcome" />
-        </Stack.Protected>
-        <Stack.Protected guard={done}>
-          {[
-            "(tabs)",
-            "topic",
-            "lesson",
-            "quiz",
-            "game",
-            "story",
-            "parents",
-            "progress",
-          ].map((name) => (
-            <Stack.Screen key={name} name={name} />
-          ))}
-        </Stack.Protected>
-      </Stack>
+      <VoiceGuidanceProvider>
+        <Stack screenOptions={{ headerShown: false }}>
+          <Stack.Protected guard={!done}>
+            <Stack.Screen name="welcome" />
+          </Stack.Protected>
+          <Stack.Protected guard={done}>
+            {[
+              "(tabs)",
+              "topic",
+              "lesson",
+              "quiz",
+              "game",
+              "story",
+              "parents",
+              "progress",
+            ].map((name) => (
+              <Stack.Screen key={name} name={name} />
+            ))}
+          </Stack.Protected>
+        </Stack>
+      </VoiceGuidanceProvider>
     </>
   );
 }

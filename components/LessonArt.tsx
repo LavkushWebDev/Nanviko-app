@@ -1,4 +1,4 @@
-import { Picture } from "@/components/Picture";
+import { WordArt } from "./WordArt";
 import { View } from "react-native";
 import Svg, { Circle, Rect, Path, Polygon } from "react-native-svg";
 import { Item } from "@/types";
@@ -14,6 +14,22 @@ const paints = [
 ];
 export function LessonArt({ item }: { item: Item }) {
   const { id, art } = item;
+  if (id.startsWith("abc") || id.startsWith("hindi"))
+    return (
+      <View
+        style={{
+          flexDirection: "row",
+          alignItems: "center",
+          justifyContent: "center",
+          flexWrap: "wrap",
+        }}
+      >
+        <T bold size={76} color="#603AB9">
+          {id.startsWith("abc") ? item.en[0] : item.hi.split(" • ")[0]}
+        </T>
+        {art !== item.hi && <WordArt item={item} size={126} />}
+      </View>
+    );
   if (id.startsWith("numbers")) {
     const n = Number(art);
     return (
@@ -82,5 +98,5 @@ export function LessonArt({ item }: { item: Item }) {
       </Svg>
     );
   }
-  return <Picture art={art} size={184} />;
+  return <WordArt item={item} size={184} />;
 }

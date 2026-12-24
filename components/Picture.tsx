@@ -1,9 +1,17 @@
 import { memo, useEffect, type ReactNode } from "react";
-import { Image, ImageStyle, Platform, StyleSheet, Text, View } from "react-native";
+import {
+  Image,
+  ImageStyle,
+  Platform,
+  StyleSheet,
+  Text,
+  View,
+} from "react-native";
 import { pictures } from "@/data/pictures";
 import { c } from "@/constants/theme";
 import Animated, {
   Easing,
+  cancelAnimation,
   useAnimatedStyle,
   useReducedMotion,
   useSharedValue,
@@ -86,7 +94,7 @@ export const Picture = memo(function Picture({
             easing: Easing.inOut(Easing.sin),
           }),
         ),
-        -1,
+        2,
         false,
       ),
     );
@@ -103,10 +111,14 @@ export const Picture = memo(function Picture({
             easing: Easing.inOut(Easing.sin),
           }),
         ),
-        -1,
+        2,
         true,
       ),
     );
+    return () => {
+      cancelAnimation(progress);
+      cancelAnimation(tilt);
+    };
   }, [animate, reduced, art, progress, tilt]);
 
   const floatStyle = useAnimatedStyle(() => {
@@ -147,10 +159,7 @@ export const Picture = memo(function Picture({
           fadeDuration={0}
           resizeMode="contain"
           source={source}
-          style={[
-            { width: side, height: side },
-            web3dShadow,
-          ]}
+          style={[{ width: side, height: side }, web3dShadow]}
         />
         {!!suffix && (
           <Text

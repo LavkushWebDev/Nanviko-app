@@ -1,3 +1,8 @@
+import { AnimatedMascot } from "@/components/mascot/AnimatedMascot";
+import { MascotSpeechBubble } from "@/components/mascot/MascotSpeechBubble";
+import { topicMessage } from "@/constants/voiceMessages";
+import { useVoiceGuidance } from "@/hooks/useVoiceGuidance";
+import { useColumns } from "@/hooks/useColumns";
 import { memo, useCallback } from "react";
 import { FlatList, Pressable, StyleSheet, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
@@ -27,7 +32,7 @@ const Cell = memo(function Cell({
   const theme = TOPIC_THEMES[index % TOPIC_THEMES.length];
 
   return (
-    <View style={styles.cell}>
+    <View style={[styles.cell, { width: `${100 / useColumns()}%` }]}>
       <Pressable
         accessibilityRole="button"
         accessibilityLabel={(completed ? "✓ " : "") + item[lang]}
@@ -72,7 +77,9 @@ export default function List() {
   const topic = topicOf(useLocalSearchParams<{ id: string }>().id),
     lang = usePrefs((state) => state.lang),
     t = useText();
-  const cols = 2;
+  const cols = useColumns();
+  const intro = topicMessage(topic)[lang],
+    say = useVoiceGuidance(intro, { key: topic.id });
 
   const renderItem = useCallback(
     ({ item, index }: { item: Item; index: number }) => (
@@ -92,6 +99,10 @@ export default function List() {
         ListHeaderComponent={
           <View style={styles.header}>
             <ScreenHeader title={topic[lang]} />
+            <View style={s.row}>
+              <AnimatedMascot expression="encouraging" size={90} />
+              <MascotSpeechBubble text={intro} replay={() => say(intro)} />
+            </View>
             <AppButton
               label={t("Take a quiz", "क्विज़ खेलें")}
               onPress={() => router.push("/quiz?id=" + topic.id)}
@@ -113,7 +124,7 @@ export default function List() {
 const styles = StyleSheet.create({
   list: {
     width: "100%",
-    maxWidth: 500,
+    maxWidth: 960,
     alignSelf: "center",
   },
   content: {

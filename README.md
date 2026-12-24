@@ -50,13 +50,19 @@ Development builds include the development client. Preview produces an APK for s
 
 The route files live in app. Reusable UI and art live in components. Shared interactions are in features, design tokens in constants, content in data and progress in store and services. AsyncStorage saves age, language, onboarding and audio choices. SQLite records attempts. One completed lesson, story or game earns one star per unique activity. A quiz earns three on its first nonzero result per topic. The daily quiz uses the device date as its key. The unique partial index protects against double awards. Reset clears attempts and stars and retains preferences. Android application data clearing also deletes preferences.
 
-The device's offline speech voice is the default and speaks lesson words automatically at a child-friendly pace. Nanviko checks for a matching local voice and falls back to the bundled MP3 clips when one is unavailable or reports an error. Parents can choose the bundled clips in settings. Online voices are not selected. No drawing is written to disk. The gate is designed to discourage accidental access by young children. It does not authenticate adults.
+## Navi and voice guidance
+
+The home greeting plays on the first home visit in a session. Tap the bubble or speaker to repeat it. Topic cards have separate open and listen buttons. Lessons play only the chosen language once. The English and हिन्दी buttons switch or replay the word. A tap during the same utterance is ignored. The existing parent settings control sound and the preference for device speech on lessons without a reviewed teacher clip.
+
+`services/voice.ts` owns a single active utterance or audio player. The focus hook in `hooks/useVoiceGuidance.ts` cancels pending announcements and releases playback on navigation. `components/audio/VoiceGuidanceProvider.tsx` handles mute, backgrounding and native screen readers. TalkBack users can choose replay manually. Text remains visible with sound off or when an offline voice is missing. Quiz prompts, feedback, stories, games and rewards use the selected device language. The selector filters voices marked online or remote and prefers female or enhanced voices when identified. Availability and offline behavior depend on the device speech engine.
+
+The ABC cards use new synthetic teacher recordings for all English names and 19 Hindi words. For गेंद, अंगूर, रानी, खरगोश, बाघ, छाता and घड़ी, the app prefers the phone voice and retains the previous MP3 for offline fallback. All 261 lessons keep both bundled clips. No microphone is used. No drawing is written to disk. The gate is designed to discourage accidental access by young children. It does not authenticate adults.
 
 ## Assets and maintenance
 
-Niko the rabbit, the Lottie animation, number diagrams, shape art, balloon illustrations and stories were created for this project. The 125 bundled 3D pictures in assets/pictures come from [Microsoft Fluent Emoji](https://github.com/microsoft/fluentui-emoji) under the [MIT license](licenses/fluent-emoji.txt). Small inline symbols may vary with the device. Fonts are bundled from @expo-google-fonts packages under their included font licenses. Keep notices with distributions.
+Navi is an original purple baby dinosaur. The layered vector lives in `assets/mascot/Navi.tsx`. The launcher uses `navi-icon.png` rendered from the same design. `components/mascot/AnimatedMascot.tsx` drives ten poses with Reanimated, including a mouth animation linked to playback. Idle movement is finite and pauses off screen. Reduced motion keeps poses static. `CategoryArt`, `WordArt` and `LessonArt` provide vector illustrations and combine them with the existing picture library. The 125 bundled 3D pictures in assets/pictures come from [Microsoft Fluent Emoji](https://github.com/microsoft/fluentui-emoji) under the [MIT license](licenses/fluent-emoji.txt). Small inline symbols may vary with the device. Fonts are bundled from @expo-google-fonts packages under their included font licenses. Keep notices with distributions.
 
-Audio is synthetic. To regenerate from data/lessons.json on Windows with Python 3.11, install espeakng-loader, lameenc and Pillow and run `python scripts/audio.py`. The speech engine is a build tool and is not shipped. Run `python scripts/mascot.py` for the launcher artwork. When changing lesson IDs update data/questions.json and rerun tests. Keep existing IDs stable so saved progress remains valid.
+The reviewed ABC clips were made with Sound, separated at pauses and normalized. Keep their IDs stable. The legacy audio script skips ABC to protect these recordings. When changing lesson IDs update data/questions.json and rerun tests. Keep existing IDs stable so saved progress remains valid.
 
 ## Advertising and privacy
 
@@ -67,8 +73,8 @@ Review [Google Play Families policies](https://support.google.com/googleplay/and
 See [TESTING.md](TESTING.md) for verification scope.
 
 
-## Rive animation
+## Reward animation
 
-Niko waves, blinks, jumps and tilts his head in three original looping Rive animations. Sunny bounces alongside him. A separate 2.8-second Reanimated burst throws stars and paper across the quiz, results and rewards views. Tap the star in Rewards to replay. Quiz and game feedback and results use the same Reward state machine. Reduced motion uses static artwork. Run `node scripts/star.mjs` after artwork changes or a canvas runtime upgrade to regenerate public/sunny.riv, wave.riv, cheer.riv, hint.riv, the shared byte arrays and the local WebAssembly runtime. Rebuild the Android development client after installing the native Rive and Nitro dependencies. Expo Go cannot load these native modules.
+Sunny, the original reward star, uses the embedded Rive animation on Android. The web preview uses an inline animated SVG so the star can appear even if the server cannot deliver a WebAssembly file. Celebrations combine Sunny with Navi and a short confetti burst. Tap the star in Rewards to replay. The reward component uses static art when reduced motion is enabled. Rebuild the Android development client after native changes. Expo Go cannot load the Rive and Nitro dependencies.
 
 

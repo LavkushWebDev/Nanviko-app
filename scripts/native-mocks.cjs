@@ -12,7 +12,19 @@ let width = 320,
   id = "abc";
 const container = ({ children }) => React.createElement("div", null, children);
 const blank = () => null;
-const animated = { duration: () => null };
+const animated = {
+  delay() {
+    return this;
+  },
+  duration() {
+    return this;
+  },
+};
+class AnimatedValue {
+  interpolate() {
+    return 0;
+  }
+}
 const mock = {
   "@rive-app/react-native": {
     useRiveFile: () => ({ riveFile: null }),
@@ -34,6 +46,8 @@ const mock = {
     ScrollView: container,
     TextInput: blank,
     Modal: ({ visible, children }) => (visible ? children : null),
+    Platform: { OS: "web" },
+    Animated: { Value: AnimatedValue, View: container },
     useWindowDimensions: () => ({ width, height: 700 }),
   },
   "expo-router": {
@@ -56,14 +70,10 @@ const mock = {
     useAnimatedStyle: (fn) => fn(),
     useReducedMotion: () => false,
   },
-  "react-native-svg": {
-    __esModule: true,
-    default: container,
-    Path: blank,
-    Circle: blank,
-    Rect: blank,
-    Polygon: blank,
-  },
+  "react-native-svg": new Proxy(
+    { __esModule: true, default: container },
+    { get: (target, property) => target[property] ?? blank },
+  ),
   "lucide-react-native": new Proxy({}, { get: () => blank }),
 };
 Module._load = function (name, parent, main) {

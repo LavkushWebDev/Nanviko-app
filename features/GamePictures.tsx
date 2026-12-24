@@ -1,4 +1,4 @@
-import { Niko } from "@/components/Niko";
+import { AnimatedMascot } from "@/components/mascot/AnimatedMascot";
 import { View, StyleSheet, Pressable, useWindowDimensions } from "react-native";
 import { Check, X, Sparkle } from "lucide-react-native";
 import { Picture, Pop } from "@/components/Picture";
@@ -58,7 +58,16 @@ export function Prompt({
       />
       <View style={styles.stageGloss} pointerEvents="none" />
       <View style={styles.promptRow}>
-        <Niko mood={mood} size={q.art ? 95 : Math.min(width * 0.34, 148)} />
+        <AnimatedMascot
+          expression={
+            mood === "hint"
+              ? "encouraging"
+              : mood === "cheer"
+                ? "happy"
+                : "thinking"
+          }
+          size={q.art ? 95 : Math.min(width * 0.34, 148)}
+        />
         <View style={styles.bubble}>
           <T center bold size={22} color="#362A4C">
             {q.prompt}
@@ -129,7 +138,7 @@ export function Choices({
       }}
     >
       {q.options.map((o) => {
-        const right = !!chosen && o === q.answer,
+        const right = chosen === q.answer && o === q.answer,
           wrong = chosen === o && !right;
         const label = artLabels.get(o)?.[lang] ?? o;
         const icon = pictures[o.split(" ")[0]];
